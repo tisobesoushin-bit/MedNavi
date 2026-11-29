@@ -1,1 +1,5 @@
 .DS_Store
+.claude/
+stresscheck/_dev*
+node_modules/
+_preview.html

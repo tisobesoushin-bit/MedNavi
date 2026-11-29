@@ -1,0 +1,8 @@
+# 株式会社メドナビ
+# ※ GitHub Pages のサブフォルダ公開中はこのファイルは効きません（独自ドメインにしたときに有効になります）。
+#    それまではサイトマップを Google Search Console から直接送ります。
+User-agent: *
+Disallow: /stresscheck/
+Disallow: /_preview.html
+
+Sitemap: https://tisobesoushin-bit.github.io/MedNavi/sitemap.xml

@@ -3,539 +3,257 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>会社のかかりつけ産業医｜名古屋のメドナビ株式会社</title>
-<meta name="description" content="健診・勤怠データから「会うべき社員」を見つけ、産業医から会いに行く。社長へ毎月レポートを届ける、名古屋の産業医サービスです。初回は今の産業医契約の点検（無料）から。">
+<title>メドナビ｜従業員が安心して働ける職場を、あたりまえに。</title>
+<meta name="description" content="名古屋の産業医サービス、メドナビ。健診やストレスチェック、勤怠などのデータから会うべき社員を見つけ、産業医のほうから声をかけ、結果を毎月社長にお伝えします。ストレスチェック、スポット相談、健康経営の認定サポートにも対応します。">
+<link rel="canonical" href="https://tisobesoushin-bit.github.io/MedNavi/">
+<meta property="og:title" content="メドナビ｜従業員が安心して働ける職場を、あたりまえに。">
+<meta property="og:description" content="名古屋の産業医サービス、メドナビ。健診やストレスチェック、勤怠などのデータから会うべき社員を見つけ、産業医のほうから声をかけ、結果を毎月社長にお伝えします。ストレスチェック、スポット相談、健康経営の認定サポートにも対応します。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tisobesoushin-bit.github.io/MedNavi/">
+<meta property="og:image" content="https://tisobesoushin-bit.github.io/MedNavi/images/ogp.jpg">
+<meta property="og:site_name" content="株式会社メドナビ（設立準備中）">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ProfessionalService",
+ "name": "株式会社メドナビ（設立準備中）",
+ "alternateName": "MedNavi",
+ "url": "https://tisobesoushin-bit.github.io/MedNavi/",
+ "logo": "https://tisobesoushin-bit.github.io/MedNavi/images/logo-mark.svg",
+ "image": "https://tisobesoushin-bit.github.io/MedNavi/images/ogp.jpg",
+ "description": "名古屋の産業医サービス、メドナビ。健診やストレスチェック、勤怠などのデータから会うべき社員を見つけ、産業医のほうから声をかけ、結果を毎月社長にお伝えします。ストレスチェック、スポット相談、健康経営の認定サポートにも対応します。",
+ "areaServed": [
+  {
+   "@type": "AdministrativeArea",
+   "name": "愛知県"
+  },
+  {
+   "@type": "City",
+   "name": "名古屋市"
+  }
+ ],
+ "knowsAbout": [
+  "産業医",
+  "ストレスチェック",
+  "健康経営",
+  "休職・復職の面談",
+  "面接指導"
+ ]
+}
+</script>
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{
-  --navy:#111b2b; --navy-2:#1c2a40; --mint:#4fc4b0; --mint-strong:#2a9d8a; --mint-soft:#e7f7f4;
-  --ink:#1b2433; --sub:#5a6577; --line:#e3e8ef; --bg:#ffffff; --bg-alt:#f5f8fb;
-  --radius:18px; --shadow:0 10px 30px rgba(17,27,43,.08);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{word-break:auto-phrase;text-wrap:pretty;font-family:"Noto Sans JP",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16px;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-.container{width:min(1120px,100% - 32px);margin-inline:auto}
-.en{font-family:"Montserrat",sans-serif;letter-spacing:.12em;font-weight:700;font-size:.8rem;color:var(--mint-strong)}
-section{padding:96px 0}
-.alt{background:var(--bg-alt)}
-.sec-head{text-align:center;margin-bottom:48px}
-.sec-head h2{font-size:clamp(1.6rem,3.2vw,2.2rem);font-weight:900;line-height:1.4;margin-top:6px}
-.sec-head p{color:var(--sub);margin-top:12px}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:700;transition:.2s}
-.btn-primary{background:var(--navy);color:#fff}
-.btn-primary:hover{background:var(--mint-strong)}
-.btn-ghost{border:1.5px solid var(--line);background:#fff}
-.btn-ghost:hover{border-color:var(--navy)}
-.btn .arrow{transition:transform .2s}
-.btn:hover .arrow{transform:translateX(4px)}
-
-/* header */
-header{position:sticky;top:0;z-index:50;background:var(--navy)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-.nav .logo img{height:26px;width:auto}
-.nav ul{display:flex;gap:28px;list-style:none;color:#cfd8e3;font-size:.92rem}
-.nav ul a:hover,.nav ul a.active{color:#fff}
-.nav ul a.active{box-shadow:inset 0 -2px 0 var(--mint)}
-.nav ul a{display:block;padding:6px 0;white-space:nowrap}
-.nav .cta{white-space:nowrap;background:var(--mint);color:var(--navy);padding:10px 20px;border-radius:999px;font-weight:700;font-size:.9rem}
-.nav .cta:hover{background:#fff}
-
-/* hero */
-.hero{padding:72px 0 80px;background:linear-gradient(180deg,#f2f8fa 0%,#fff 100%)}
-.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
-.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:900;line-height:1.35;margin:0 0 20px}
-.hero h1 em{font-style:normal;color:var(--mint-strong)}
-.hero .lead{color:var(--sub);font-size:1.05rem;max-width:34em}
-.hero .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
-.hero .note{font-size:.82rem;color:var(--sub);margin-top:14px}
-.hero-img{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:16/10;background:#eef7f6}
-.hero-img img{object-position:62% center}
-.hero-img img{width:100%;height:100%;object-fit:cover}
-
-.trust{border-block:1px solid var(--line);padding:22px 0;background:#fff}
-.trust ul{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 40px;list-style:none;font-weight:700;font-size:.95rem}
-.trust li::before{content:"✓";color:var(--mint-strong);margin-right:8px}
-
-/* problems */
-.cards{display:grid;gap:20px}
-.cards-4{grid-template-columns:repeat(4,1fr)}
-.cards-3{grid-template-columns:repeat(3,1fr)}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
-.card .num{font-family:Montserrat;font-weight:800;color:var(--mint);font-size:1.6rem;line-height:1}
-.card h3{font-size:1.32rem;font-weight:900;line-height:1.5;margin:16px 0 12px;color:var(--navy)}
-.card p{color:var(--sub);font-size:.9rem;line-height:1.75}
-.bridge{text-align:center;margin-top:44px;font-size:clamp(1.15rem,2.4vw,1.45rem);font-weight:700}
-.bridge strong{background:linear-gradient(transparent 62%,#bfece4 62%)}
-
-/* service */
-.svc-label{display:flex;align-items:center;gap:12px;font-weight:700;margin:0 0 18px}
-.svc-label::after{content:"";flex:1;height:1px;background:var(--line)}
-.svc{display:flex;flex-direction:column}
-.svc .icon{width:52px;height:52px;border-radius:14px;background:var(--mint-soft);display:grid;place-items:center;font-size:1.5rem}
-.svc .sub-en{font-family:Montserrat;font-size:.7rem;letter-spacing:.14em;color:var(--sub);margin-top:16px}
-.svc h3{margin-top:2px}
-.svc.main{border-top:4px solid var(--navy)}
-
-/* first step */
-.first{background:var(--navy);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
-.first .en{color:var(--mint)}
-.first li{font-weight:700}
-.first h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:900;line-height:1.45;margin:8px 0 16px}
-.first p{color:#c8d2de}
-.first ul{list-style:none;margin-top:24px;display:grid;gap:10px}
-.first li{padding-left:28px;position:relative}
-.first li::before{content:"";position:absolute;left:0;top:.55em;width:16px;height:16px;border-radius:50%;background:var(--mint);opacity:.9}
-.price-box{background:#fff;color:var(--ink);border-radius:20px;padding:32px;text-align:center}
-.price-box .label{font-size:.9rem;color:var(--sub)}
-.price-box .big{font-size:3rem;font-weight:900;color:var(--navy);line-height:1.2;margin:6px 0}
-.price-box small{display:block;color:var(--sub);font-size:.82rem;margin-bottom:20px}
-.price-box .btn{width:100%;justify-content:center}
-.first .caution{font-size:.82rem;color:#9fb0c3;margin-top:18px}
-
-/* strength */
-.strength{display:grid;gap:20px}
-.str{display:grid;grid-template-columns:90px 1fr;gap:24px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px}
-.str .n{font-family:Montserrat;font-weight:800;font-size:2.6rem;color:var(--mint);line-height:1}
-.str h3{font-size:1.5rem;font-weight:900;line-height:1.45;margin-bottom:10px;color:var(--navy)}
-.str p{color:var(--sub);font-size:.92rem}
-
-/* voice */
-.voice-card{max-width:900px;margin-inline:auto;background:#fff;border:1px solid var(--line);border-radius:28px;padding:56px 56px 44px;position:relative;box-shadow:var(--shadow);text-align:center}
-.voice-card::before{content:"“";position:absolute;top:-34px;left:50%;transform:translateX(-50%);width:68px;height:68px;border-radius:50%;background:var(--mint);color:#fff;font-family:Georgia,serif;font-size:3.4rem;line-height:84px}
-.voice-card blockquote{font-size:clamp(1.5rem,3.4vw,2.2rem);font-weight:900;line-height:1.55;color:var(--navy)}
-.voice-card blockquote em{font-style:normal;background:linear-gradient(transparent 62%,#bfece4 62%)}
-.voice-card .who{margin-top:22px;font-weight:700;color:var(--sub)}
-.voice-card .who b{color:var(--ink);font-size:1.05rem;margin-left:6px}
-.voice-facts{margin-top:36px;padding-top:28px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(2,1fr);gap:16px;text-align:left}
-.voice-facts div{background:var(--bg-alt);border-radius:14px;padding:18px 20px}
-.voice-facts .h{font-weight:900;color:var(--navy);font-size:1.05rem}
-.voice-facts p{color:var(--sub);font-size:.88rem;margin-top:4px}
-.voice-card .fine{font-size:.78rem;color:var(--sub);margin-top:18px}
-
-/* price */
-.plans{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:900px;margin-inline:auto}
-.plan{background:#fff;border:1px solid var(--line);border-radius:22px;padding:36px;position:relative;display:flex;flex-direction:column}
-.plan.rec{border:2px solid var(--mint-strong);box-shadow:var(--shadow)}
-.plan .badge{position:absolute;top:-14px;left:28px;background:var(--mint-strong);color:#fff;font-size:.8rem;font-weight:700;padding:4px 14px;border-radius:999px}
-.plan h3{font-size:1.5rem;font-weight:900;color:var(--navy)}
-.plan .desc{color:var(--sub);font-size:.88rem;margin:10px 0 20px}
-.plan .amount{font-weight:900;color:var(--navy);font-size:1rem}
-.plan .amount b{font-size:2.6rem;margin:0 2px}
-.plan .amount small{color:var(--sub);font-weight:500;font-size:.8rem;margin-left:6px}
-.plan ul{list-style:none;margin:20px 0 28px;display:grid;gap:8px;flex:1}
-.plan li{padding-left:24px;position:relative;font-size:.95rem}
-.plan li::before{content:"✓";position:absolute;left:0;color:var(--mint-strong);font-weight:700}
-.plan .btn{justify-content:center}
-.price-note{max-width:900px;margin:24px auto 0;color:var(--sub);font-size:.82rem}
-
-/* flow */
-.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:f}
-.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;position:relative}
-.step::before{counter-increment:f;content:counter(f);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-family:Montserrat;font-weight:700;margin-bottom:14px}
-.step h3{font-size:1.3rem;font-weight:900;margin-bottom:10px;color:var(--navy)}
-.step p{color:var(--sub);font-size:.88rem}
-
-/* message & about */
-.message{display:grid;grid-template-columns:340px 1fr;gap:56px;align-items:center}
-.message .photo{border-radius:24px;overflow:hidden;aspect-ratio:3/4;box-shadow:var(--shadow)}
-.message .photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
-.message h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:900;line-height:1.5;margin:8px 0 20px}
-.message p{color:var(--sub);margin-bottom:14px}
-.message .sign{color:var(--ink);font-weight:700;margin-top:20px}
-.message .sign span{display:block;font-weight:400;font-size:.88rem;color:var(--sub)}
-.about-table{width:100%;max-width:860px;margin-inline:auto;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
-.about-table th,.about-table td{padding:20px 24px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-.about-table th{color:var(--navy);width:28%;background:#fafcfd;font-weight:700;white-space:nowrap}
-.about-table tr:last-child th,.about-table tr:last-child td{border-bottom:0}
-
-/* faq */
-.faq{max-width:860px;margin-inline:auto;display:grid;gap:14px}
-.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px 24px}
-.faq summary{cursor:pointer;list-style:none;padding:20px 0;font-weight:900;font-size:1.12rem;color:var(--navy);display:flex;gap:14px;align-items:flex-start}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::before{content:"Q";font-family:Montserrat;color:var(--mint-strong);font-weight:800}
-.faq summary::after{content:"+";margin-left:auto;font-size:1.3rem;line-height:1.2;color:var(--sub)}
-.faq details[open] summary::after{content:"−"}
-.faq details p{padding:0 0 20px 30px;color:var(--sub);font-size:.92rem}
-
-/* contact */
-.contact{background:var(--navy);color:#fff;text-align:center}
-.contact .en{color:var(--mint)}
-.contact h2{font-size:clamp(1.7rem,3.6vw,2.4rem);font-weight:900;line-height:1.45;margin:10px 0 16px}
-.contact p{color:#c8d2de}
-.contact .btn{margin-top:32px;background:var(--mint);color:var(--navy);font-size:1.05rem;padding:18px 36px}
-.contact .btn:hover{background:#fff}
-.contact .small{font-size:.82rem;margin-top:14px;color:#9fb0c3}
-
-footer{background:#0b1220;color:#8d9bb0;padding:40px 0;font-size:.85rem}
-footer .row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
-footer img{height:20px;width:auto}
-
-/* reveal */
-.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
-.reveal.on{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
-
-/* responsive */
-@media (max-width:1100px){
-  .cards-4{grid-template-columns:repeat(2,1fr)}
-}
-@media (max-width:960px){
-  .cards-3{grid-template-columns:repeat(2,1fr)}
-  .flow{grid-template-columns:repeat(2,1fr)}
-  .first{grid-template-columns:1fr;padding:40px 28px}
-  .message{grid-template-columns:1fr;gap:32px}
-  .message .photo{max-width:320px;margin-inline:auto}
-}
-@media (max-width:1040px){
-  html{scroll-padding-top:120px}
-  .nav{flex-wrap:wrap;height:auto;padding-top:12px}
-  .nav .cta{padding:8px 16px;font-size:.82rem}
-  .nav ul{order:3;width:100%;gap:22px;overflow-x:auto;padding:6px 0 8px;font-size:.88rem;scrollbar-width:none}
-  .nav ul::-webkit-scrollbar{display:none}
-}
-@media (max-width:820px){
-  .voice-card{padding:52px 24px 32px}
-  .voice-facts{grid-template-columns:1fr}
-  .hero-grid{grid-template-columns:1fr}
-  .hero{padding:48px 0 56px}
-  .plans{grid-template-columns:1fr}
-}
-@media (max-width:560px){
-  section{padding:68px 0}
-  .cards-4,.cards-3,.flow{grid-template-columns:1fr}
-  .str{grid-template-columns:1fr;gap:10px;padding:26px}
-  .about-table th,.about-table td{display:block;width:100%}
-  .about-table th{border-bottom:0;padding-bottom:4px}
-  .about-table td{padding-top:4px}
-  .hero .actions .btn{width:100%;justify-content:center}
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/navy.css">
 </head>
 <body>
 
-<header>
-  <div class="container nav" id="nav">
-    <a href="#top" class="logo" aria-label="MedNavi トップへ"><img src="images/logo.png" alt="MedNavi"></a>
-    <ul>
-      <li><a href="#problems">お悩み</a></li>
-      <li><a href="#service">サービス</a></li>
-      <li><a href="#voice">導入企業の声</a></li>
-      <li><a href="#price">料金</a></li>
-      <li><a href="#flow">流れ</a></li>
-      <li><a href="#about">会社概要</a></li>
-      <li><a href="#faq">よくある質問</a></li>
-      <li><a href="lp-stresscheck/">ストレスチェック</a></li>
-    </ul>
-    <a href="#contact" class="cta">無料で点検を相談</a>
+<header class="head" id="head">
+  <div class="container inner">
+    <a href="./" class="brand" aria-label="株式会社メドナビ トップへ"><img src="images/logo-mark.svg" alt=""><span class="logo-txt"><span class="logo-en">Med<b>N</b>avi</span><span class="logo-ja">株式会社メドナビ</span></span><span class="tagline">会社のかかりつけ産業医</span></a>
+    <nav class="nav" id="nav" aria-label="メインメニュー">
+      <a href="about/">私たちについて</a>
+      <div class="has-sub">
+        <button type="button">サービス</button>
+        <div class="sub">
+          <a href="service/">会社のかかりつけ産業医</a>
+          <a href="lp-stresscheck/">ストレスチェック</a>
+          <a href="spot/">スポット相談</a>
+          <a href="kenko-keiei/">健康経営の認定サポート</a>
+        </div>
+      </div>
+      <a href="#contact">お問い合わせ</a>
+      <!-- 受検アプリの公開まで非表示（11/29）：<a href="stresscheck/">社員ログイン</a> -->
+      <a href="#contact" class="btn btn-navy small cta">無料で相談</a>
+    </nav>
+    <button class="menu-btn" id="menu" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav"><span></span></button>
   </div>
 </header>
 
-<main id="top">
-
-<!-- HERO -->
-<section class="hero">
-  <div class="container hero-grid">
-    <div>
-      <h1>待つ産業医から、<br><em>会いに行く</em>産業医へ。</h1>
-      <p class="lead">健診と勤怠のデータから「今、会うべき社員」を見つけ、産業医のほうから面談に行きます。結果は毎月、社長に1枚のレポートでお届けします。</p>
-      <div class="actions">
-        <a href="#contact" class="btn btn-primary">今の産業医契約を無料で点検 <span class="arrow">→</span></a>
-        <a href="#service" class="btn btn-ghost">サービスを見る</a>
-      </div>
-      <p class="note">名古屋・愛知を中心に対応しています。</p>
-      <p class="note">50人未満の事業場のストレスチェック（2028年4月から義務）は <a href="lp-stresscheck/" style="color:inherit;text-decoration:underline">専用ページへ →</a></p>
-    </div>
-    <div class="hero-img"><img src="images/interview.jpg" alt="社員と面談する産業医" width="1600" height="900"></div>
+<main>
+<!-- ① ファーストビュー -->
+<div class="kv">
+  <div class="reel" aria-hidden="true">
+    <div class="item current"><div class="pic" style="background-image:url(images/photos/hero1.jpg);background-position:60% center"></div></div>
+    <div class="item"><div class="pic" style="background-image:url(images/photos/hero2.jpg);background-position:80% 30%"></div></div>
+    <div class="item"><div class="pic" style="background-image:url(images/photos/hero3.jpg)"></div></div>
   </div>
-</section>
-
-<div class="trust">
-  <ul class="container">
-    <li>医師が直接対応</li>
-    <li>社員50名からの選任に対応</li>
-    <li>社労士と連携</li>
-    <li>個人情報は法令に沿って管理</li>
-  </ul>
+  <div class="kv-copy">
+    <h1 class="kv-title"><span class="ln">従業員が安心して働ける職場を、</span><span class="ln">あたりまえに。</span></h1>
+  </div>
+  <div class="kv-dots" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
 </div>
 
-<!-- PROBLEMS -->
-<section id="problems">
-  <div class="container">
-    <div class="sec-head reveal">
-      <span class="en">PROBLEMS</span>
-      <h2>こんなことでお困りではありませんか？</h2>
-    </div>
-    <div class="cards cards-4">
-      <div class="card reveal"><div class="num">01</div><h3>産業医はいるが、月1回来て帰るだけ</h3><p>何をしてもらえているのか、社長にも社員にも見えていない。</p></div>
-      <div class="card reveal"><div class="num">02</div><h3>衛生委員会の議題を、会社が全部作っている</h3><p>毎月の議題探しと資料づくりが、総務の負担になっている。</p></div>
-      <div class="card reveal"><div class="num">03</div><h3>不調の社員が相談に来ない</h3><p>気づいたときには休職・退職。前触れをつかめていない。</p></div>
-      <div class="card reveal"><div class="num">04</div><h3>50名を超えたが、何から始めればいいか分からない</h3><p>産業医の選任、衛生委員会、ストレスチェック。法律の義務を整理したい。</p></div>
-    </div>
-    <p class="bridge reveal">社員は、自分から産業医のところへは来ません。<br>だから<strong>産業医のほうから会いに行く</strong>仕組みをつくります。</p>
-  </div>
-</section>
-
-<!-- SERVICE -->
-<section id="service" class="alt">
-  <div class="container">
-    <div class="sec-head reveal">
-      <span class="en">SERVICE</span>
-      <h2>会社のかかりつけ産業医</h2>
-      <p>法律で決まった産業医の仕事に、「見つける・会いに行く・伝える」を加えます。</p>
-    </div>
-
-    <p class="svc-label reveal">毎月の中心となる3つの支援</p>
-    <div class="cards cards-3">
-      <div class="card svc main reveal">
-        <div class="icon">🔍</div>
-        <span class="sub-en">FIND</span>
-        <h3>会うべき社員を見つける</h3>
-        <p>健診結果と勤怠（残業・欠勤・遅刻の変化）から、面談が必要な社員を産業医が選びます。</p>
-      </div>
-      <div class="card svc main reveal">
-        <div class="icon">🤝</div>
-        <span class="sub-en">VISIT</span>
-        <h3>産業医から会いに行く面談</h3>
-        <p>「なぜ会いたいのか」を具体的に伝えて面談に誘います。申し出を待つだけの面談はしません。</p>
-      </div>
-      <div class="card svc main reveal">
-        <div class="icon">📄</div>
-        <span class="sub-en">REPORT</span>
-        <h3>社長へ毎月のレポート</h3>
-        <p>組織の健康状態と次の打ち手を1枚にまとめ、10分でご報告します。個人が特定される内容は載せません。</p>
-      </div>
-    </div>
-
-    <p class="svc-label reveal" style="margin-top:48px">あわせてお届けする支援</p>
-    <div class="cards cards-3">
-      <div class="card svc reveal">
-        <div class="icon">🗂️</div>
-        <span class="sub-en">COMMITTEE</span>
-        <h3>衛生委員会の議題パック</h3>
-        <p>毎月の議題と資料を産業医がご用意します。総務の方の準備が軽くなります。</p>
-      </div>
-      <div class="card svc reveal">
-        <div class="icon">🎬</div>
-        <span class="sub-en">MONTHLY VIDEO</span>
-        <h3>月1回の健康動画</h3>
-        <p>産業医が話す数分の動画を社員ページで配信。顔の見える産業医になり、相談のハードルを下げます。</p>
-      </div>
-      <div class="card svc reveal">
-        <div class="icon">🧭</div>
-        <span class="sub-en">ROADMAP</span>
-        <h3>健康経営ロードマップ</h3>
-        <p>会社の人数・業種と社長の目的から、1年間の取り組みを計画します。健康経営優良法人をめざす会社にも。</p>
-      </div>
+<!-- ② 代表メッセージ -->
+<section class="alt" id="message">
+  <div class="container msg">
+    <figure class="rv">
+      <img src="images/representative.jpg" alt="代表 磯部 輝紀">
+      <figcaption class="name"><b>磯部 輝紀</b>代表／産業医・総合診療科医・泌尿器科専門医</figcaption>
+    </figure>
+    <div class="rv">
+      <p class="label">代表メッセージ</p>
+      <h2>待っていても、<br>社員は相談に来ません。</h2>
+      <p>産業医として社員と向き合うなかで、気づいたことがあります。不調を抱えた社員ほど、自分からは面談を申し込みません。「会っても何も変わらない」「会社に知られそうで怖い」。産業医が待っているだけでは、その声は届きません。</p>
+      <p>だからこそ、健診やストレスチェック、勤怠などのデータから前触れをとらえ、医師のほうから声をかける。その結果を社長に毎月お伝えし、会社として手を打てるようにする。それがメドナビの考える「会社のかかりつけ産業医」です。</p>
+      <a href="about/#message" class="link">メッセージの全文 →</a>
     </div>
   </div>
 </section>
 
-<!-- FIRST STEP -->
-<section>
+<!-- ③ メドナビの強み -->
+<section id="strength">
   <div class="container">
-    <div class="first reveal">
-      <div>
-        <span class="en">FIRST STEP</span>
-        <h2>まずは、今の産業医契約の点検から。</h2>
-        <p>今の契約書と衛生委員会の議事録を拝見し、社長に30分お話を伺います。法律で決まっているのにできていないこと、同じ金額でできることを1枚にまとめてお渡しします。</p>
-        <ul>
-          <li>今の産業医契約書の確認</li>
-          <li>衛生委員会の議事録の確認（個人名のないもの）</li>
-          <li>社長へのヒアリング 30分</li>
-          <li>点検結果を1枚のレポートでお渡し</li>
-        </ul>
-        <p class="caution">※ 点検の段階では、健診結果など社員個人の情報はお預かりしません。</p>
-      </div>
-      <div class="price-box">
-        <div class="label">産業医契約の点検</div>
-        <div class="big">無料</div>
-        <small>オンライン・訪問どちらでも対応</small>
-        <a href="#contact" class="btn btn-primary">点検を申し込む <span class="arrow">→</span></a>
-      </div>
+    <p class="label">メドナビの強み</p>
+    <h2>産業医が、自分から動きます。</h2>
+    <div class="g3">
+      <div class="card rv"><span class="pill">社長</span><p>社員の不調に、気づけない。「体調が悪いのかな、と思っていたら、辞めていた」。</p></div>
+      <div class="card rv"><span class="pill">社員</span><p>どんなときに産業医に連絡してもいいのかわからない。<br>会っても変わらないし、会社に知られそうで怖い。</p></div>
+      <div class="card rv"><span class="pill">産業医</span><p>間にいるのに待っているだけ。<br>巡視をするだけでは、社内の実態がわからない。</p></div>
+    </div>
+    <p class="bridge">メドナビは、法律で決まった産業医の仕事に、3つを加えます。</p>
+    <div class="g3">
+      <div class="card rv"><p class="no">01</p><h3>データで見つける</h3><p>健診やストレスチェック、勤怠（残業・欠勤・遅刻の変化）などのデータから、面談が必要な社員に対して産業医側からもアプローチします。</p></div>
+      <div class="card rv"><p class="no">02</p><h3>医師から会いに行く</h3><p>「なぜ会いたいのか」を具体的に伝えて、産業医のほうから面談に誘います。</p></div>
+      <div class="card rv"><p class="no">03</p><h3>社長に伝える</h3><p>組織の健康状態と次の一手を毎月お伝えします。個人が特定される内容は載せません。</p></div>
     </div>
   </div>
 </section>
 
-<!-- STRENGTH -->
-<section id="strength" class="alt">
+<!-- ④ 導入企業の声 -->
+<section class="tint" id="voice">
   <div class="container">
-    <div class="sec-head reveal">
-      <span class="en">STRENGTH</span>
-      <h2>MedNaviの強み</h2>
-    </div>
-    <div class="strength">
-      <div class="str reveal"><div class="n">01</div><div><h3>医師が直接、会社に入る</h3><p>産業医・総合診療科医・泌尿器科専門医の代表が自ら担当します。仲介ではなく、顔の見える医師が継続して会社を診ます。</p></div></div>
-      <div class="str reveal"><div class="n">02</div><div><h3>データで「会うべき人」を絞る</h3><p>健診と勤怠の変化を組み合わせ、限られた訪問時間を必要な社員に集中させます。</p></div></div>
-      <div class="str reveal"><div class="n">03</div><div><h3>社労士と連携し、労務までつなぐ</h3><p>休職・復職の規程や就業上の配慮など、労務の手続きが必要な場面は連携する社労士と一緒に対応します。</p></div></div>
+    <div class="voice rv">
+      <p class="label c">導入企業の声</p>
+      <blockquote>「産業医がここまで<br>伝えてくれるとは思わなかった。」</blockquote>
+      <cite>製造業　社長</cite>
+      <div class="g2">
+        <div class="fact"><b>選定</b><br>健診結果と勤怠の変化から、面談が必要な社員を産業医が選びました。</div>
+        <div class="fact"><b>面談・報告</b><br>候補となった8人中7人と面談し、結果を社長にお伝えしました。</div>
+      </div>
+      <p class="note">※ 会社名・個人が特定される情報は掲載していません。</p>
     </div>
   </div>
 </section>
 
-<!-- VOICE -->
-<section id="voice">
+<!-- ⑤ サービス -->
+<section class="alt" id="service">
   <div class="container">
-    <div class="sec-head reveal">
-      <span class="en">VOICE</span>
-      <h2>導入企業の声</h2>
-    </div>
-    <div class="voice-card reveal">
-      <blockquote><em>産業医がここまで<br>伝えてくれるとは</em><br>思わなかった。</blockquote>
-      <p class="who">製造業<b>社長</b></p>
-      <div class="voice-facts">
-        <div><p class="h">データで会うべき社員を選定</p><p>健診結果と勤怠の変化から、面談が必要な社員を産業医が選びました。</p></div>
-        <div><p class="h">8人中7人と面談、社長へ報告</p><p>産業医から声をかけて面談し、結果を社長にお伝えしました。</p></div>
-      </div>
-      <p class="fine">※ 会社名・個人が特定される情報は掲載していません。</p>
-    </div>
-  </div>
-</section>
-
-<!-- PRICE -->
-<section id="price" class="alt">
-  <div class="container">
-    <div class="sec-head reveal">
-      <span class="en">PRICE</span>
-      <h2>料金の目安</h2>
-      <p>社員数と訪問回数に合わせて、個別にお見積りします。</p>
-    </div>
-    <div class="plans">
-      <div class="plan reveal">
-        <h3>産業医契約の点検</h3>
-        <p class="desc">今の契約で足りていること・足りていないことを整理します。</p>
-        <div class="amount"><b>0</b>円</div>
-        <ul>
-          <li>契約書・議事録の確認</li>
-          <li>社長ヒアリング 30分</li>
-          <li>点検レポート1枚</li>
-        </ul>
-        <a href="#contact" class="btn btn-ghost">点検を申し込む</a>
-      </div>
-      <div class="plan rec reveal">
-        <span class="badge">おすすめ</span>
+    <p class="label">サービス</p>
+    <h2>会社の規模と、困りごとに合わせて。</h2>
+    <div class="svc">
+      <div class="svc-main rv">
+        <span class="tag">社員50名以上の会社</span>
         <h3>会社のかかりつけ産業医</h3>
-        <p class="desc">法定の産業医業務に、データ分析・面談・毎月のレポートを加えたプランです。</p>
-        <div class="amount">月<b>9</b>万円〜<small>税別／社員150名規模の目安</small></div>
-        <ul>
-          <li>産業医の選任・毎月の訪問</li>
-          <li>健診・勤怠データから面談対象を選定</li>
-          <li>産業医から会いに行く面談</li>
-          <li>社長への毎月のレポート</li>
-          <li>衛生委員会の議題パック・健康動画</li>
-        </ul>
-        <a href="#contact" class="btn btn-primary">相談する <span class="arrow">→</span></a>
+        <p>産業医の選任・毎月/隔月の訪問に、「見つける・会いに行く・伝える」を加えます。メドナビの強みを、毎月まるごとお届けするサービスです。</p>
+        <a href="service/" class="btn btn-navy">詳しく見る</a>
+      </div>
+      <div class="svc-side">
+        <a href="lp-stresscheck/" class="svc-sm rv"><span class="tag">50人未満も2028年4月から義務</span><h3>ストレスチェック</h3><p>医師が実施者になり、高ストレスの社員との面接まで同じ医師が受け持ちます。</p><span class="more">詳しく見る →</span></a>
+        <a href="spot/" class="svc-sm rv"><span class="tag">産業医の契約がなくても</span><h3>スポット相談</h3><p>休職・復職の判断、ストレスチェック後の面接、健康経営の相談を1回から。</p><span class="more">詳しく見る →</span></a>
+        <a href="kenko-keiei/" class="svc-sm rv"><span class="tag">健康経営優良法人をめざす会社</span><h3>健康経営の認定サポート</h3><p>認定の要件を満たす取り組みを、計画から実行まで、産業医が伴走します。</p><span class="more">詳しく見る →</span></a>
       </div>
     </div>
-    <p class="price-note">※ 料金は税別・目安です。社員数、拠点数、訪問回数により前後します。健康経営ロードマップの作成は個別にお見積りします。健康経営優良法人の申請代行は行っていません。</p>
   </div>
 </section>
 
-<!-- FLOW -->
-<section id="flow">
+<!-- ⑥ 無料の相談 -->
+<section class="tint" id="first">
   <div class="container">
-    <div class="sec-head reveal">
-      <span class="en">FLOW</span>
-      <h2>ご相談から開始までの流れ</h2>
+    <p class="label">はじめの一歩</p>
+    <h2>まずは、無料の相談から。</h2>
+    <p class="lead">社長に30分お話を伺い、御社に合わせた1枚をお渡しします。</p>
+    <div class="g2" style="margin-top:32px">
+      <div class="card rv"><h3 style="color:var(--navy)">これから産業医を選ぶ会社</h3><p class="src" style="margin-bottom:8px">社員が50人を超えた・超えそう</p><p>産業医の選任と、あわせて必要になること（衛生委員会・健康診断の報告・ストレスチェックなど）を、「いつまでに、何をするか」の1枚にまとめてお渡しします。</p></div>
+      <div class="card rv"><h3 style="color:var(--navy)">今、産業医がいる会社</h3><p class="src" style="margin-bottom:8px">今の契約を見直したい</p><p>今の契約書と衛生委員会の議事録を拝見し、法律で決まっているのにできていないこと、同じ金額でできることを、1枚にまとめてお渡しします。「今の産業医のままでよい」とお伝えすることもあります。</p></div>
     </div>
-    <div class="flow">
-      <div class="step reveal"><h3>お問い合わせ</h3><p>会社の規模と、今の産業医の状況をフォームからお知らせください。</p></div>
-      <div class="step reveal"><h3>無料の点検</h3><p>契約書と議事録を拝見し、社長に30分お話を伺います。</p></div>
-      <div class="step reveal"><h3>ご提案・お見積り</h3><p>点検結果をもとに、支援内容と費用、開始時期をご提案します。</p></div>
-      <div class="step reveal"><h3>選任・開始</h3><p>産業医として選任いただき、データの受け取り方を決めて伴走を始めます。</p></div>
-    </div>
+    <p class="note">※ この段階では、健診結果など社員個人の情報はお預かりしません。</p>
+    <div class="center"><a href="#contact" class="btn btn-navy">無料で相談する</a></div>
   </div>
 </section>
 
-<!-- MESSAGE -->
-<section id="message" class="alt">
-  <div class="container message">
-    <div class="photo reveal"><img src="images/representative.jpg" alt="代表 磯部 輝紀" width="750" height="1000" loading="lazy"></div>
-    <div class="reveal">
-      <span class="en">MESSAGE</span>
-      <h2>社員が来るのを待つのではなく、<br>産業医が会いに行く。</h2>
-      <p>産業医の資格を取ったとき、どう会社に関わり、何をすれば社員の役に立てるのか、分かりませんでした。そして多くの会社で、産業医は月に一度来て、相談がなければ帰っていきます。</p>
-      <p>不調を抱えた社員ほど、自分からは相談に来ません。だからこそ、データで前触れをとらえ、医師のほうから声をかける。その結果を社長に毎月お伝えし、会社として手を打てるようにする。それがMedNaviの考える「会社のかかりつけ産業医」です。</p>
-      <p class="sign">代表　磯部 輝紀<span>医師（産業医・総合診療科医・泌尿器科専門医）</span></p>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about">
+<!-- ⑦ 大切にすること -->
+<section id="values">
   <div class="container">
-    <div class="sec-head reveal">
-      <span class="en">ABOUT</span>
-      <h2>会社概要</h2>
+    <p class="label">大切にすること</p>
+    <h2>4つの約束</h2>
+    <div class="g2">
+      <div class="card rv"><p class="no s">#01</p><h3>データで見つける</h3><p>健診やストレスチェック、勤怠などのデータから、今会うべき社員を見つけます。勘ではなく、根拠をもって声をかけます。</p></div>
+      <div class="card rv"><p class="no s">#02</p><h3>医師から会いに行く</h3><p>申し出を待つのではなく、「なぜ会いたいのか」を伝えて、医師のほうから面談に誘います。</p></div>
+      <div class="card rv"><p class="no s">#03</p><h3>社長に伝える</h3><p>組織の健康状態と次の一手を、毎月社長にお伝えします。会社として手を打てるようにします。</p></div>
+      <div class="card rv"><p class="no s">#04</p><h3>社員の秘密を守る</h3><p>社長へのレポートに、個人が特定される内容は載せません。社員が安心して話せることが、すべての前提です。</p></div>
     </div>
-    <table class="about-table reveal">
-      <tr><th>名称</th><td>メドナビ株式会社（MedNavi Co., Ltd.）<br><small style="color:var(--sub)">設立準備中</small></td></tr>
-      <tr><th>代表</th><td>磯部 輝紀（いそべ てるき）<br>医師／産業医・総合診療科医・泌尿器科専門医</td></tr>
-      <tr><th>事業内容</th><td>産業医業務の受託<br>産業保健・労働衛生に関するコンサルティング<br>従業員の健康管理・健康経営に関する支援</td></tr>
-      <tr><th>対応エリア</th><td>愛知県・名古屋市を中心に対応</td></tr>
-    </table>
   </div>
 </section>
 
-<!-- FAQ -->
-<section id="faq" class="alt">
+<!-- ⑧ なぜ、今必要なのか -->
+<section class="alt" id="why">
   <div class="container">
-    <div class="sec-head reveal">
-      <span class="en">Q &amp; A</span>
-      <h2>よくある質問</h2>
+    <p class="label">なぜ、今必要なのか</p>
+    <h2>健康診断も、ストレスチェックも、<br>「やっただけ」で終わっていませんか。</h2>
+    <div class="why">
+      <figure class="rv"><img src="images/photos/fatigue.jpg" alt="" loading="lazy"></figure>
+      <div class="rv">
+        <div class="why-item"><h3>健康診断</h3><p class="big">約6割</p><p>働く人の約6割に、健康診断で何らかの所見があります。けれど多くの会社では、結果の紙を本人に渡し、「受診してください」と文面で伝えて終わり。受診しないまま、生活も変わらないまま、翌年の健診を迎えます。</p><p class="src">出典：厚生労働省「定期健康診断結果調」（令和7年、有所見率59.7%）</p></div>
+        <div class="why-item"><h3>こころの健康</h3><p>ストレスチェックの結果も、本人に届いて終わり。不調を抱えた社員ほど、自分からは相談に来ません。</p></div>
+        <div class="why-item"><h3>会社全体</h3><p>社員の健康は、本人の心がけだけでは変わりません。働き方、仕事の割り振り、管理職の関わり方。健康経営とは、福利厚生を一つ足すことではなく、会社の方針そのものを見直すことです。</p></div>
+      </div>
     </div>
-    <div class="faq reveal">
-      <details><summary>今の産業医との契約があっても相談できますか？</summary><p>はい。まずは今の契約の点検（無料）から承ります。点検の結果、今の産業医のままでよいとお伝えすることもあります。</p></details>
-      <details><summary>健診結果などの個人情報はどう扱いますか？</summary><p>契約前の点検では、社員個人の情報はお預かりしません。産業医として選任いただいた後、法令と社内規程に沿って必要な範囲でのみ取り扱い、社長へのレポートには個人が特定される内容を載せません。</p></details>
-      <details><summary>社員が50名未満でも依頼できますか？</summary><p>はい、ご相談ください。50名を超える前に、何を準備すればよいかの整理からお手伝いします。</p></details>
-      <details><summary>健康経営優良法人の申請もしてもらえますか？</summary><p>申請の代行は行っていませんが、認定の要件にもつながる取り組みの計画づくりと実行を産業医として支援します。</p></details>
-      <details><summary>名古屋市外でも対応できますか？</summary><p>愛知県内を中心に訪問しています。それ以外の地域は、訪問の頻度やオンラインの活用を含めてご相談ください。</p></details>
-    </div>
+    <p class="close-box rv">だからメドナビは、健診やストレスチェック、勤怠などのデータから会うべき社員を見つけ、産業医側から会いに行き、個人情報を守りながらも、社員一人ひとりの変化から会社の環境改善に必要な次の一手を社長と一緒に考えます。</p>
   </div>
 </section>
 
-<!-- CONTACT -->
-<section id="contact" class="contact">
-  <div class="container reveal">
-    <span class="en">CONTACT</span>
-    <h2>まずは、今の産業医契約の<br>点検からはじめませんか。</h2>
-    <p>点検は無料です。お問い合わせフォームからお気軽にご連絡ください。</p>
-    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeF6QFRc60WYbavuzhzeRi-msKDbGkxGaXLs9l8NWaJLPV_Jw/viewform" class="btn" target="_blank" rel="noopener">お問い合わせフォーム <span class="arrow">→</span></a>
-    <p class="small">Googleフォームが別タブで開きます。</p>
+<!-- ⑨ 一緒に動く方へ -->
+<section id="partners">
+  <div class="container">
+    <p class="label">一緒に動く方へ</p>
+    <h2>産業医の価値を、一緒に上げませんか。</h2>
+    <div class="g2">
+      <div class="card rv"><p class="no s">産業医の先生へ</p><h3>「会いに行く産業医」を、一緒につくる</h3><p>健診やストレスチェック、勤怠などのデータから会うべき社員を見つけ、医師から声をかけ、社長に伝える。この進め方に賛同いただける産業医の先生を探しています。</p></div>
+      <div class="card rv"><p class="no s">社労士の方へ</p><h3>労務と医療を、一緒につなぐ</h3><p>顧問先の休職・復職やストレスチェックのご相談など、医師の手が必要な場面でご連携ください。</p></div>
+    </div>
+    <p class="note">お問い合わせフォームのご相談内容に「一緒に動きたい」とお書きください。</p>
   </div>
 </section>
 
+<!-- ⑩ お問い合わせ -->
+<section class="alt" id="contact">
+  <div class="container">
+    <div class="contact rv">
+      <p class="label c">お問い合わせ</p>
+      <h2>まずは、30分の無料相談から<br>はじめませんか。</h2>
+      <p>これから産業医を選ぶ会社も、今の産業医との契約がある会社も、ご相談いただけます。<br>ストレスチェックやスポット相談、健康経営のご相談も、お気軽にご連絡ください。</p>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSeF6QFRc60WYbavuzhzeRi-msKDbGkxGaXLs9l8NWaJLPV_Jw/viewform" target="_blank" rel="noopener" class="btn btn-navy ext">お問い合わせフォーム</a>
+      <p class="note">Googleフォームが別タブで開きます。</p>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer>
-  <div class="container row">
-    <img src="images/logo.png" alt="MedNavi">
-    <span>&copy; 2026 MedNavi</span>
+<footer class="foot">
+  <div class="container">
+    <div class="inner">
+      <div>
+        <a href="./" class="brand" aria-label="株式会社メドナビ トップへ"><img src="images/logo-mark.svg" alt=""><span class="logo-txt"><span class="logo-en">Med<b>N</b>avi</span><span class="logo-ja">株式会社メドナビ</span></span></a>
+        <p>会社のかかりつけ産業医<br>名古屋・愛知を中心に、オンラインでも対応しています。</p>
+      </div>
+      <div>
+        <h4>サービス</h4>
+        <ul><li><a href="service/">会社のかかりつけ産業医</a></li><li><a href="lp-stresscheck/">ストレスチェック</a></li><li><a href="spot/">スポット相談</a></li><li><a href="kenko-keiei/">健康経営の認定サポート</a></li></ul>
+      </div>
+      <div>
+        <h4>メドナビについて</h4>
+        <ul><li><a href="about/">私たちについて</a></li><li><a href="about/#company">会社概要</a></li><li><a href="#contact">お問い合わせ</a></li><!-- 受検アプリの公開まで非表示（11/29）：<li><a href="stresscheck/">ストレスチェック 社員ログイン</a></li> --></ul>
+      </div>
+    </div>
+    <p class="copy">株式会社メドナビ（設立準備中）　© 2026 MedNavi</p>
   </div>
 </footer>
 
-<script>
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-  // 表示中のセクションをヘッダーで強調
-  const links=[...document.querySelectorAll('.nav ul a')];
-  const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
-  links.forEach(a=>{const t=document.querySelector(a.getAttribute('href'));if(t)spy.observe(t)});
-</script>
-<script type="module">
-  // 文節の切れ目で改行する（auto-phrase 非対応のブラウザ向け）
-  import {loadDefaultJapaneseParser} from 'https://cdn.jsdelivr.net/npm/budoux@0.6.2/+esm';
-  if(!CSS.supports('word-break','auto-phrase')){
-    const parser=loadDefaultJapaneseParser();
-    document.querySelectorAll('h1,h2,h3,p,li,td,summary,.lead').forEach(el=>parser.applyToElement(el));
-  }
-</script>
+<script src="assets/navy.js"></script>
 </body>
 </html>

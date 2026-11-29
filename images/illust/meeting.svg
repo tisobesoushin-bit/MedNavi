@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="#2c3a35" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<title>職場の集計を社長と産業医で一緒に読む</title>
+<rect x="120" y="30" width="160" height="96" rx="4" fill="#fbfaf5"/>
+<path d="M140 108V88M168 108V70M196 108V80M224 108V60M252 108V92" stroke="#cfe0d6" stroke-width="12"/>
+<path d="M140 108V88M168 108V70M196 108V80M224 108V60M252 108V92"/>
+<path d="M134 110h132"/>
+<circle cx="224" cy="56" r="5" fill="#b98d4e" stroke="none"/>
+<path d="M200 126v26"/>
+<path d="M40 232h320"/>
+<circle cx="102" cy="150" r="18" fill="#f3e9da"/>
+<path d="M85 146c2-14 30-15 34 2" fill="#2c3a35"/>
+<path d="M68 232c0-34 14-56 34-56s34 22 34 56" fill="#cfe0d6"/>
+<path d="M126 196l38-50" />
+<circle cx="298" cy="150" r="18" fill="#f3e9da"/>
+<path d="M280 144c3-14 31-14 35 2" fill="#2c3a35"/>
+<path d="M264 232c0-34 14-56 34-56s34 22 34 56" fill="#fbfaf5"/>
+<path d="M298 176v30"/>
+<path d="M288 180c-6 16 2 26 10 26s16-10 10-26"/>
+<rect x="166" y="206" width="68" height="26" rx="3" fill="#e9dfc7"/>
+<path d="M178 218h44"/>
+</svg>

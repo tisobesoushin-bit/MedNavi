@@ -1,181 +1,155 @@
 /*
-  ストレスチェックLP：紺＋金の明るいデザインへの上書き（2026-11-27）
-  theme.css（旧・暗い地）とLP内の<style>の後に読み込む。文章は変えず、見た目だけを変える。
-  design.md D1：LPは新デザインに合わせる（公開前にループの監査が必要）
+  ストレスチェックLP v3：紺＋金の明るいデザインへの上書き（2026-11-29）
+  LP内の<style>の後に読み込む。文章は変えず、見た目だけを変える。
+  旧版（v2LP用）は 99_不要になったファイル/2026-11-29_LP_v2明るい版（未公開）/ に控え。
 */
 :root{
-  --night:#fbfaf7; --night-2:#ffffff; --night-3:#f1f4f8;
-  --rule:#e2e0da;
-  --sand:#1f3a5f;          /* 旧：暗い地の見出し → 紺 */
-  --mist:#2b2b2b;          /* 旧：暗い地の本文 → 濃い文字 */
-  --ivory:#ffffff;         /* カードは白 */
-  --paper:#f1f4f8;         /* 明るい節 → うすい紺 */
-  --ink:#161616; --ink-sub:#3f3f3f; --line:#e2e0da;
-  --teal:#8a6a1f;          /* 強調（旧ミント） → 金の文字色 */
-  --teal-deep:#1f3a5f;     /* 旧：深緑 → 紺 */
-  --gold:#c9a24a; --alert:#a8442f;
-  --navy:#1f3a5f; --navy-dark:#152a46; --navy-soft:#e8eef5; --gold-text:#8a6a1f; --gold-soft:#f6efde;
-  --serif-en:"Montserrat","Noto Sans JP",sans-serif;
-  --serif-ja:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;
+  --navy:#1f3a5f; --navy-dark:#152a46; --navy-soft:#e8eef5;
+  --gold:#c9a24a; --gold-text:#8a6a1f; --gold-soft:#f6efde;
+  /* 旧ミント → 金・紺 */
+  --mint:#c9a24a; --mint-strong:#8a6a1f; --mint-soft:#f6efde;
+  --ink:#2b2b2b; --sub:#4a4a4a; --line:#e2e0da; --bg:#fff; --bg-alt:#f1f4f8;
+  --warn:#a8442f; --warn-soft:#fbf1ec;
+  --radius:20px;
 }
-body,.textured{background:var(--night);color:var(--mist);font-size:17px}
-section{padding:104px 0}
+body{font-size:17px;color:var(--ink)}
+.en{color:var(--gold-text);font-size:.85rem}
+.sec-head h2,.card h3,.point h3,.risk h3,.tl h3,.ob-cards h4,.message h2{font-weight:700}
+.sec-head p,.card p,.point p,.risk p,.tl p,.ob-cards p,.step p,.message p{color:var(--sub)}
+.card p,.point p,.risk p,.ob-cards p{font-size:1rem}
+.step p{font-size:.95rem}
+.card .num,.point .n{font-weight:700}
 
-/* 見出しまわり：明朝・細字をやめ、ゴシックの太字で大きく濃く */
-.ttl .en{font-weight:700;color:var(--navy);font-size:clamp(1.8rem,3.4vw,2.4rem);letter-spacing:.02em}
-.ttl .ja{font-size:.95rem;font-weight:700;color:var(--gold-text);opacity:1}
-.ttl::after{background:var(--gold);opacity:.5}
-.lead-ja,.on-light .lead-ja{color:var(--ink);font-weight:700;letter-spacing:.04em}
-.lead-ja em,.on-light .lead-ja em{color:var(--navy);background:linear-gradient(transparent 62%,var(--gold-soft) 62%)}
-.sub{color:var(--ink-sub)}
-.card h3,.timeline h3,.steps h3,.opt h3,.examples h3,.scene h3,.relief .item h3,.doctor h3,.why h3,.reco h3,.faq summary,.opt summary,.talk dt{font-weight:700}
-
-/* ボタン：紺の角丸 */
-.btn{border-radius:999px;font-size:1rem;padding:16px 30px}
-.btn::before{font-family:var(--sans)}
-.btn-ivory{background:var(--navy);color:#fff}
-.btn-ivory:hover{background:var(--navy-dark)}
-.btn-line{border:2px solid var(--navy);color:var(--navy);background:#fff}
-.btn-line:hover{background:var(--navy-soft);border-color:var(--navy)}
-.btn.small{padding:10px 20px;font-size:.92rem}
+/* ボタン：紺の角丸（文字は白） */
+.btn-primary,.btn-mint{background:var(--navy);color:#fff}
+.btn-primary:hover,.btn-mint:hover{background:var(--navy-dark);color:#fff}
 
 /* ヘッダー：白地＋ロゴ */
-.site-head{background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid transparent}
-.site-head.solid{background:rgba(255,255,255,.97);box-shadow:none;border-color:var(--line)}
-.brand{align-items:center;gap:14px}
-.brand img{height:38px;width:auto}
+header{background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.brand{gap:14px}
+.brand img,.nav .brand img{height:38px;width:auto}
 .brand .logo-txt{display:flex;flex-direction:column;line-height:1.1}
 .brand .logo-en{font-family:"Avenir Next","Montserrat","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:1.55rem;color:#161616;letter-spacing:-.01em}
 .brand .logo-en b{color:#2b8570;font-weight:700}
 .brand .logo-ja{font-size:.68rem;color:#4f4f4f;letter-spacing:.32em;margin-top:3px;font-weight:500}
-.brand .tagline{font-size:.82rem;color:#4f4f4f;letter-spacing:.08em;white-space:nowrap;padding-left:14px;border-left:1px solid var(--line)}
-.site-head nav a{font-size:.92rem;font-weight:500;color:var(--mist);border-bottom-width:2px}
-.site-head nav a:hover,.site-head nav a.active{color:var(--navy);border-color:var(--gold)}
-.menu-btn{border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--navy)}
-.menu-btn span,.menu-btn::before,.menu-btn::after{height:2px}
-@media (max-width:1320px){
-  .site-head nav{background:#fff}
-  .site-head nav a{font-family:var(--sans);font-weight:500;color:var(--mist);border-bottom:1px solid var(--line)}
-  .menu-open .site-head{background:#fff}
-  .brand .tagline{display:none}
+.brand .tagline{color:#4f4f4f;border-left-color:var(--line);font-weight:500}
+.gnav ul{color:var(--ink);font-size:.95rem;gap:22px}
+.gnav ul a:hover,.gnav ul a.active,.gnav ul a[aria-current]{color:var(--navy)}
+.gnav ul a.active,.gnav ul a[aria-current]{box-shadow:inset 0 -2px 0 var(--gold)}
+.nav .cta{background:var(--navy);color:#fff}
+.nav .cta:hover{background:var(--navy-dark);color:#fff}
+.menu-btn{border-color:var(--line);background:#fff}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{background:var(--navy)}
+.menu-btn[aria-expanded="true"] span{background:transparent}
+@media (max-width:1320px){.brand .tagline{display:none}}
+@media (max-width:1180px){.gnav ul a:hover,.gnav ul a[aria-current]{color:var(--navy)}}
+@media (max-width:560px){
+  header .container.nav{width:calc(100% - 28px)}
+  .brand{gap:8px}
+  .brand img,.nav .brand img{height:28px}
+  .brand .logo-en{font-size:1.15rem}
+  .brand .logo-ja{font-size:.6rem;letter-spacing:.2em}
+  .menu-btn{width:40px;height:40px}
+  .menu-btn span{left:10px;top:19px}
 }
-@media (max-width:560px){.brand .logo-en{font-size:1.3rem}.brand img{height:32px}}
 
 /* ヒーロー：写真の上に白いグラデーション、文字は濃く */
-.hero .photo::after{background:linear-gradient(90deg,rgba(251,250,247,.98) 0%,rgba(251,250,247,.92) 42%,rgba(251,250,247,.35) 75%,rgba(251,250,247,.1) 100%),linear-gradient(0deg,var(--night) 0%,transparent 22%)}
-.hero h1{color:var(--ink);font-weight:700;letter-spacing:.04em}
-.hero h1 em{color:var(--navy);background:linear-gradient(transparent 62%,var(--gold-soft) 62%)}
-.hero .kicker{color:var(--navy);font-weight:700}
-.hero .lead{color:var(--ink-sub)}
-.hero .note{font-size:.9rem;color:var(--ink-sub)}
-.tag{border-radius:999px;padding:4px 14px;font-size:.82rem;background:var(--navy)}
-.tag.teal{background:var(--navy)}
-.tag.gold{background:var(--gold-text)}
-@media (max-width:560px){
-  .hero .photo::after{background:linear-gradient(0deg,var(--night) 12%,rgba(251,250,247,.93) 55%,rgba(251,250,247,.55) 100%)}
+.hero-v6{background:#fbfaf7;color:var(--ink)}
+.hv-bg::after{background:linear-gradient(90deg,rgba(251,250,247,.99) 0%,rgba(251,250,247,.96) 40%,rgba(251,250,247,.55) 60%,rgba(251,250,247,0) 80%)}
+.hv-badge{color:var(--navy);border:1.5px solid var(--navy);background:#fff;font-weight:700}
+.hero-v6 h1.hv-title{color:var(--ink);font-weight:700}
+.hero-v6 h1.hv-title em{color:var(--navy);background:linear-gradient(transparent 62%,var(--gold-soft) 62%)}
+.hv-lead{color:var(--sub)}
+.hv-strength{background:#fff;border:1px solid var(--line);box-shadow:0 2px 14px rgba(31,58,95,.06);backdrop-filter:none}
+.hv-strength .os-label{color:var(--gold-text)}
+.hv-strength .os-flow li{background:var(--navy);color:#fff}
+.hv-strength .os-flow li:not(:last-child)::after{color:var(--gold)}
+.hv-strength .os-text{color:var(--ink)}
+.hv-ghost{border:2px solid var(--navy);color:var(--navy);background:#fff}
+.hv-ghost:hover{background:var(--navy-soft);border-color:var(--navy)}
+.hv-note{color:var(--sub);font-size:.9rem}
+@media (max-width:860px){
+  .hv-bg::after{background:linear-gradient(180deg,rgba(251,250,247,0) 60%,#fbfaf7 100%)}
+  .hv-inner{margin-top:0;padding-top:20px}
 }
 
-/* カード・枠：白地、角丸、うすい影 */
-.card,.steps li,.stat,.scene,.relief .item,.talk,.opt,.reco,.sr,.why>div,.illust,.story .illust{border-radius:var(--r,24px)}
-.card,.steps li{background:#fff;color:var(--ink-sub);font-size:.98rem;box-shadow:0 2px 14px rgba(31,58,95,.06);border:1px solid var(--line)}
-.on-light .card{background:#fff}
-.card .meta{color:var(--navy)}
-.no{color:var(--gold-text);font-weight:700}
-.steps li{font-size:.95rem}
-.steps li::before{color:var(--gold-text);font-weight:700}
+/* 見出しの帯・強調 */
+.catch-band .catch,.hero .catch{font-weight:700}
+.catch-band .catch em{color:var(--navy);background:linear-gradient(transparent 62%,var(--gold-soft) 62%)}
+.bridge strong{background:linear-gradient(transparent 62%,var(--gold-soft) 62%)}
 
-.stat{background:#fff;border:1px solid var(--line);color:var(--ink-sub)}
-.stat .num{font-weight:700}
-.stat .big{font-weight:700;color:var(--ink)}
-.stat .detail{font-size:.95rem}
-.stat .src{font-size:.85rem}
-.scene{background:#fff;border:1px solid var(--line)}
-.scene h3,.scene strong{color:var(--ink)}
-.sources,.evidence,.fine{font-size:.85rem;opacity:1;color:var(--ink-sub)}
-.sources a,.evidence a{color:var(--navy);border-bottom:1px solid currentColor}
+/* カード：白地、角丸、うすい影 */
+.card,.point,.risk,.ob-box,.ob-cards div,.step,.talk,.after-box div,.cred div{border-radius:var(--radius);box-shadow:0 2px 14px rgba(31,58,95,.06)}
+.stat .big{font-weight:700}
+.stat p span:last-child{font-size:.85rem}
+.sources,.evidence,.fine{font-size:.85rem;color:var(--sub)}
+.sources a,.evidence a{color:var(--navy)}
+.tl .dot{background:var(--navy)}
+.tl:not(:last-child)::after{background:var(--gold)}
+.talk .label{color:var(--gold-text);font-size:.9rem}
+.talk dt{font-weight:700}
+.after-box .us{border-color:var(--navy);background:var(--navy-soft)}
+.obligation{background:#fbf6ef}
 
-.story .illust,.talk,.opt{background:#fff;border:1px solid var(--line)}
-.talk .label{font-size:.9rem;color:var(--gold-text);font-weight:700}
-.talk dt.dr{color:var(--navy)}
-.compare2 .us{background:var(--navy-soft);color:var(--ink-sub);border-color:var(--navy)}
-.compare2 .us h3{color:var(--navy)}
+/* 料金：紺の箱をやめ、うすい紺の地に */
+.reco{background:var(--navy-soft);color:var(--ink);border:2px solid var(--navy)}
+.reco .tag{background:var(--navy);color:#fff}
+.reco h3{color:var(--ink);font-weight:700}
+.reco p{color:var(--sub);font-size:.95rem}
+.reco .price{color:var(--ink)}
+.reco .price b{color:var(--navy);font-weight:700}
+.reco .price small{color:var(--sub);font-size:.85rem}
+.price-main{border-color:var(--navy)}
+.price-main li::before{color:var(--gold-text)}
+.amount b{font-weight:700}
+.compare thead th{background:var(--navy)}
+.compare thead th.us{background:var(--gold-text)}
+.compare td.us{background:var(--gold-soft)}
+.opt summary,.faq details{border-radius:16px}
 
-.relief .item{background:#fff;border:1px solid var(--line);font-size:.98rem;box-shadow:0 2px 14px rgba(31,58,95,.06)}
-.relief .item h3{color:var(--ink)}
+/* 担当する医師 */
+.cred b{font-weight:700}
+.message .sign span{font-size:.92rem}
 
-/* 料金 */
-.reco{background:var(--navy-soft);color:var(--ink-sub);border:2px solid var(--navy)}
-.reco h3{color:var(--ink)}
-.reco p{font-size:.98rem}
-.reco p+p{font-size:.9rem;opacity:1}
-.reco .p{color:var(--ink);font-weight:700}
-.reco .p small{color:var(--ink-sub);font-size:.85rem}
-.reco .p b{color:var(--navy);font-weight:700}
-.price b{font-weight:700}
-.price small{font-size:.85rem}
-.tbl{background:#fff;font-size:1rem;border-radius:16px;overflow:hidden}
-.tbl thead th{background:var(--navy);color:#fff;font-size:.92rem}
-.tbl thead th.us{background:var(--gold-text)}
-.tbl td.us{background:var(--gold-soft)}
-.rows li,.opt .checks{font-size:.95rem}
+/* 社労士の先生へ：紺の箱をやめ、白い枠に */
+.sr{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:0 2px 14px rgba(31,58,95,.06)}
+.sr .en{color:var(--gold-text)}
+.sr h2{color:var(--navy);font-weight:700}
+.sr p{color:var(--sub)}
+.sr li::before{background:var(--gold)}
 
-/* 医師 */
-.doctor img{border-radius:24px}
-.doctor h3{color:var(--ink)}
-.doctor .role{font-size:.92rem;color:var(--navy)}
-
-/* FAQ */
-.faq summary::before{color:var(--navy);font-weight:700}
-.faq details p{font-size:.98rem}
-
-/* 社労士の先生へ */
-.sr{background:#fff;border:1px solid var(--line)}
-.sr .checks{color:var(--ink)}
-
-/* 問い合わせ：暗い写真をやめ、うすい紺の地に */
-.contact{background:var(--navy-soft)}
-.contact .ttl::before{background:var(--gold)}
-.why>div{background:#fff;border:1px solid var(--line)}
-.why h3{color:var(--navy)}
-.why ul{font-size:.95rem}
-.contact .small{font-size:.88rem;opacity:1;color:var(--ink-sub)}
+/* 問い合わせ：うすい紺の地に */
+.contact{background:var(--navy-soft);color:var(--ink)}
+.contact .en{color:var(--gold-text)}
+.contact h2{color:var(--navy);font-weight:700}
+.contact p{color:var(--sub)}
+.contact .small{font-size:.88rem;color:var(--sub)}
+.why-now{background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+.why-now h3{color:var(--navy);font-weight:700}
+.why-now li{color:var(--ink)}
+@media (max-width:560px){.contact .btn{display:flex;width:100%}}
 
 /* フッター：白地 */
-.site-foot{background:#fff;color:#4f4f4f;font-size:.92rem;border-top:1px solid var(--line)}
-.site-foot a:hover{color:var(--navy)}
+footer{background:#fff;color:#4f4f4f;font-size:.92rem;border-top:1px solid var(--line)}
+footer a{color:inherit;text-decoration:none}
+footer .brand img{height:32px;opacity:1}
+@media (max-width:560px){footer .brand img{height:28px}}
 
-/* スマホ：ヘッダーのボタンとメニューが画面からはみ出さないように */
-@media (max-width:560px){
-  .site-head .inner{gap:10px}
-  .site-head .cta{padding:8px 12px;font-size:.8rem;margin-left:auto}
-  .site-head .cta::before{display:none}
-  .brand .logo-ja{letter-spacing:.2em}
-}
-@media (max-width:560px){.site-head .container{width:calc(100% - 28px)}.brand .logo-en{font-size:1.15rem}.brand img{height:28px}.brand{gap:8px}.brand .logo-ja{font-size:.6rem}.menu-btn{width:40px;height:40px}}
-
-/* R9 指摘への手直し（2026-11-27） */
-/* PC：見出しの後ろの人物が透けないよう、左側の白を強める */
-.hero .photo::after{background:linear-gradient(90deg,rgba(251,250,247,.99) 0%,rgba(251,250,247,.96) 46%,rgba(251,250,247,.4) 72%,rgba(251,250,247,0) 100%),linear-gradient(0deg,var(--night) 0%,transparent 22%)}
-/* 会話例：セリフは普通の太さ、話し手は色つきの札で分ける */
-.talk dd{font-weight:400}
-.talk dt{display:inline-block;align-self:start;background:var(--navy-soft);color:var(--navy);border-radius:999px;padding:0 14px;font-size:.9rem;line-height:2}
-.talk dt.dr{background:var(--gold-soft);color:var(--gold-text)}
-@media (max-width:560px){
-  /* ヒーロー：スマホでは写真を上に独立させ、もやをかけない */
-  .hero{display:block;min-height:auto;padding:64px 0 0}
-  .hero .photo{position:relative;height:240px}
-  .hero .photo img{object-position:50% 35%}
-  .hero .photo::after{background:linear-gradient(0deg,var(--night) 0%,transparent 28%)}
-  .hero .body{padding:8px 0 48px}
-  /* 見出し：英字と副題を2段にして右端に詰まらないように */
-  .ttl{flex-direction:column;align-items:flex-start;gap:2px}
-  .ttl .en{font-size:1.6rem;white-space:normal}
-  .ttl .ja{white-space:normal}
-  .contact .ttl::before{display:none}
-  /* 最後の申し込みボタンを画面幅いっぱいに */
-  .contact .btn{display:flex;width:100%;justify-content:center}
-  .talk dt{margin-top:10px}
-}
-
-.site-head .cta{margin-left:auto}
-.menu-btn[hidden],#nav[hidden]{display:none!important}
+/* R9 指摘への手直し（2026-11-29） */
+/* 小さく薄い文字を、大きく濃く */
+.stat .detail,.stat p span:last-child{font-size:.95rem;color:var(--ink)}
+.fine,.evidence,.sources,.sources a{font-size:.92rem;color:var(--ink)}
+.faq details p{font-size:1rem;color:var(--ink)}
+.hv-note{font-size:.95rem;color:var(--ink)}
+.hero-facts span,.cred span{color:var(--sub)}
+/* 金色の番号・英字の小見出しを濃く */
+.en,.card .num,.point .n,.step::before,.os-label,.talk .label{color:#7a5c12}
+.en{font-size:.9rem}
+/* ヒーロー：下の注を写真の端から離す */
+.hv-inner{padding:64px 0 88px}
+/* PC：流れは3列に、カードの文は行いっぱいまで使う */
+@media (min-width:861px){.steps{grid-template-columns:repeat(3,1fr);gap:16px}}
+.step p{font-size:1rem}
+.risk p,.step p,.ob-cards p,.card p,.point p{word-break:normal;text-wrap:wrap}
+@media (max-width:860px){.hv-inner{padding:20px 0 48px}}
+.hv-badge{font-size:.95rem;padding:6px 16px;color:var(--warn);border-color:var(--warn)}

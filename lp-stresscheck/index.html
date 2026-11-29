@@ -3,164 +3,406 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>社員50人未満のストレスチェック｜社長と産業医で職場を見直す｜名古屋のメドナビ</title>
-<meta name="description" content="2028年4月から、社員50人未満の事業場もストレスチェックが義務になります。メドナビは医師が実施者になり、職場の集計を社長と産業医で一緒に読み、次の一手を決めるところまで受け持ちます。名古屋・愛知、オンライン対応。">
+<title>ストレスチェックを医師にお任せ｜社長と産業医で職場を見直す｜名古屋のメドナビ</title>
+<meta name="description" content="社員数にかかわらず、ストレスチェックを医師が実施者として受け持ちます。職場の集計を社長と産業医で一緒に読み、次の一手を決めるところまで。2028年4月からは社員50人未満の事業場も義務になります。名古屋・愛知、オンライン対応。">
+<meta property="og:title" content="ストレスチェックを「やらされる検査」で終わらせない｜メドナビ">
+<meta property="og:description" content="社員が元気に働いてくれるから、会社は回っている。年に一度、職場の数字で確かめ、社長と産業医で次の一手を決めます。">
+<meta property="og:type" content="website">
 <link rel="canonical" href="https://tisobesoushin-bit.github.io/MedNavi/lp-stresscheck/">
 <meta property="og:url" content="https://tisobesoushin-bit.github.io/MedNavi/lp-stresscheck/">
 <meta property="og:image" content="https://tisobesoushin-bit.github.io/MedNavi/images/ogp.jpg">
 <meta property="og:site_name" content="株式会社メドナビ（設立準備中）">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:title" content="ストレスチェックを「やらされる検査」で終わらせない｜メドナビ">
-<meta property="og:description" content="社員が元気に働いてくれるから、会社は回っている。年に一度、職場の数字で確かめ、社長と産業医で次の一手を決めます。">
-<meta property="og:type" content="website">
 <meta name="theme-color" content="#1f3a5f">
 <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/theme.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
 <style>
-.container{width:min(1080px,100% - 48px)}
+:root{
+  --navy:#111b2b; --mint:#4fc4b0; --mint-strong:#2a9d8a; --mint-soft:#e7f7f4;
+  --ink:#1b2433; --sub:#5a6577; --line:#e3e8ef; --bg:#fff; --bg-alt:#f5f8fb; --warn:#c2410c; --warn-soft:#fff3eb;
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{word-break:auto-phrase;text-wrap:pretty;font-family:"Noto Sans JP",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.85;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.container{width:min(1040px,100% - 32px);margin-inline:auto}
+.en{font-family:"Montserrat",sans-serif;letter-spacing:.12em;font-weight:700;font-size:.78rem;color:var(--mint-strong)}
+section{padding:80px 0}
+.alt{background:var(--bg-alt)}
+.sec-head{text-align:center;margin-bottom:40px}
+.sec-head h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:900;line-height:1.45;margin-top:6px;color:var(--navy)}
+.sec-head p{color:var(--sub);margin-top:12px}
 
-/* hero */
-.hero{position:relative;min-height:max(640px,94vh);display:flex;align-items:flex-end;padding:140px 0 0;overflow:hidden}
-.hero .photo{position:absolute;inset:0}
-.hero .photo img{width:100%;height:100%;object-fit:cover;object-position:68% center}
-.hero .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,27,36,.97) 0%,rgba(7,27,36,.85) 42%,rgba(7,27,36,.3) 78%,rgba(7,27,36,.4) 100%),linear-gradient(0deg,rgba(7,27,36,1) 0%,transparent 30%)}
-.hero .body{position:relative;padding-bottom:80px;max-width:640px}
-.hero h1{font-family:var(--serif-ja);color:var(--ivory);font-weight:400;font-size:clamp(1.8rem,3.8vw,2.9rem);line-height:1.6;letter-spacing:.08em;margin:26px 0 0}
-.hero h1 em{font-style:normal;color:var(--teal)}
-.hero .kicker{font-family:var(--serif-ja);color:var(--sand);font-size:1.1rem;letter-spacing:.08em;margin-top:22px}
-.hero .lead{color:#d2d4ca;margin-top:22px}
-.hero .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
-.hero .note{font-size:.78rem;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:700;text-decoration:none;transition:.2s}
+.btn-primary{background:var(--navy);color:#fff}
+.btn-primary:hover{background:var(--mint-strong)}
+.btn-mint{background:var(--mint);color:var(--navy)}
+.btn-mint:hover{background:#fff}
+.btn-ghost{border:1.5px solid var(--line);background:#fff;color:var(--navy)}
+.btn-ghost:hover{border-color:var(--navy)}
 
-/* honest */
-.bridge{margin-top:56px;text-align:center}
-.bridge .lead-ja{font-size:clamp(1.2rem,2.4vw,1.6rem)}
+header{position:sticky;top:0;z-index:50;background:var(--navy)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.nav img{height:24px;width:auto}
+.nav .cta{background:var(--mint);color:var(--navy);padding:8px 18px;border-radius:999px;font-weight:700;font-size:.88rem;text-decoration:none;white-space:nowrap}
 
-/* risk */
-.stat{display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:center;background:var(--ivory);border-radius:4px;padding:44px 48px;color:var(--ink-sub)}
-.stat .num{font-family:var(--serif-en);font-weight:400;color:var(--alert);font-size:clamp(4rem,10vw,6.5rem);line-height:.9}
-.stat .num small{font-size:.4em}
-.stat .big{display:block;font-family:var(--serif-ja);font-size:1.3rem;color:var(--ink);line-height:1.7;letter-spacing:.05em;margin-bottom:10px}
-.stat .detail{display:block;font-size:.86rem}
-.stat .src{display:block;font-size:.74rem;margin-top:10px;opacity:.85}
-.scene{margin-top:20px;border:1px solid var(--rule);border-radius:4px;padding:36px 40px}
-.scene h3{font-family:var(--serif-ja);color:var(--ivory);font-weight:500;font-size:1.2rem;letter-spacing:.06em;margin-bottom:12px}
-.scene p+p{margin-top:14px}
-.scene strong{color:var(--ivory)}
-.risks{margin-top:20px}
-.sources{margin-top:28px;font-size:.74rem;opacity:.85}
-.sources a{border-bottom:1px solid var(--rule)}
+.hero{padding:64px 0 72px;background:linear-gradient(180deg,#f2f8fa 0%,#fff 100%)}
+.badge{display:inline-block;background:var(--warn-soft);color:var(--warn);font-weight:700;font-size:.88rem;padding:6px 16px;border-radius:12px}
+.hero h1{font-size:clamp(1.9rem,5vw,3rem);font-weight:900;line-height:1.38;margin:18px 0 18px;color:var(--navy)}
+.hero h1 em{font-style:normal;color:var(--mint-strong)}
+.hero .lead{color:var(--sub);font-size:1.05rem;max-width:36em}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:36px;max-width:720px}
+.hero-facts div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.hero-facts b{display:block;font-size:1.35rem;color:var(--navy);line-height:1.3}
+.hero-facts span{font-size:.82rem;color:var(--sub)}
 
-/* story */
-.story{display:grid;grid-template-columns:1fr 380px;gap:56px;align-items:start}
-.story .illust{position:sticky;top:110px;background:#f7f6ef}
-.timeline{list-style:none;border-top:1px solid var(--line)}
-.timeline li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:28px 0;border-bottom:1px solid var(--line)}
-.timeline h3{font-family:var(--serif-ja);color:var(--ink);font-weight:500;font-size:1.15rem;letter-spacing:.05em;line-height:1.7;margin-bottom:6px}
-.talk{background:#f7f6ef;border-radius:4px;padding:40px 44px;margin-top:48px}
-.talk .label{font-size:.8rem;letter-spacing:.08em;color:var(--teal-deep)}
-.talk dl{display:grid;grid-template-columns:auto 1fr;gap:18px 22px;margin-top:22px}
-.talk dt{font-family:var(--serif-ja);color:var(--ink);font-weight:500;white-space:nowrap;letter-spacing:.1em}
-.talk dt.dr{color:var(--teal-deep)}
-.talk dd{color:var(--ink);font-family:var(--serif-ja);font-size:1.02rem;line-height:1.9}
-.talk .after{margin-top:24px;padding-top:22px;border-top:1px solid var(--line);font-size:.9rem}
-.sub-head{margin:72px 0 28px}
-.compare2 .us{background:var(--night);color:var(--mist)}
-.compare2 .us h3{color:var(--ivory)}
-.evidence{margin-top:22px;font-size:.78rem}
-.evidence a{color:var(--teal-deep);border-bottom:1px solid currentColor}
+.cards{display:grid;gap:18px;grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.card .num{font-family:Montserrat;font-weight:800;color:var(--mint);font-size:1.5rem;line-height:1}
+.card h3{font-size:1.18rem;font-weight:900;line-height:1.5;margin:14px 0 10px;color:var(--navy)}
+.card p{color:var(--sub);font-size:.94rem}
+.bridge{text-align:center;margin-top:36px;font-size:clamp(1.1rem,2.6vw,1.4rem);font-weight:700}
+.bridge strong{background:linear-gradient(transparent 62%,#bfece4 62%)}
+
+.points{display:grid;gap:14px}
+.point{display:grid;grid-template-columns:48px 1fr;gap:16px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.point .n{font-family:Montserrat;font-weight:800;color:var(--mint);font-size:1.5rem;line-height:1.2}
+.point h3{font-size:1.15rem;font-weight:900;color:var(--navy);line-height:1.5;margin-bottom:4px}
+.point p{color:var(--sub);font-size:.94rem}
+
+.compare{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;font-size:.94rem}
+.compare th,.compare td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.compare thead th{background:var(--navy);color:#fff;font-weight:700}
+.compare thead th.us{background:var(--mint-strong)}
+.compare td.us{background:var(--mint-soft);font-weight:700;color:var(--navy)}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:var(--radius);border:1px solid var(--line)}
+.fine{font-size:.82rem;color:var(--sub);margin-top:12px}
+
+.price-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.price-main{background:#fff;border:2px solid var(--mint-strong);border-radius:22px;padding:30px}
+.price-main h3{font-size:1.15rem;font-weight:900;color:var(--navy)}
+.amount{font-size:1rem;margin:10px 0 4px;color:var(--navy)}
+.amount b{font-size:3rem;font-weight:900;line-height:1.1;margin:0 4px}
+.amount small{display:block;color:var(--sub);font-size:.85rem}
+.price-main ul{list-style:none;margin-top:18px;display:grid;gap:8px;font-size:.94rem}
+.price-main li{padding-left:24px;position:relative}
+.price-main li::before{content:"✓";position:absolute;left:0;color:var(--mint-strong);font-weight:900}
+.price-sub{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.price-sub table{width:100%;border-collapse:collapse;font-size:.94rem}
+.price-sub td{padding:12px 0;border-bottom:1px solid var(--line)}
+.price-sub td:last-child{text-align:right;font-weight:700;color:var(--navy);white-space:nowrap;padding-left:12px}
+.price-sub h3{font-size:1.05rem;font-weight:900;color:var(--navy);margin-bottom:6px}
+.examples{margin-top:28px}
+.examples h3{text-align:center;font-size:1.1rem;font-weight:900;color:var(--navy);margin-bottom:14px}
+
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 16px;position:relative}
+.step::before{counter-increment:s;content:"STEP " counter(s);font-family:Montserrat;font-weight:800;font-size:.72rem;letter-spacing:.1em;color:var(--mint-strong)}
+.step h3{font-size:1.02rem;font-weight:900;color:var(--navy);margin:6px 0 6px;line-height:1.45}
+.step p{font-size:.86rem;color:var(--sub);line-height:1.7}
+
+.sr{background:var(--navy);color:#fff;border-radius:26px;padding:44px}
+.sr .en{color:var(--mint)}
+.sr h2{font-size:clamp(1.35rem,3vw,1.8rem);font-weight:900;line-height:1.5;margin:8px 0 16px}
+.sr p{color:#c8d2de}
+.sr ul{list-style:none;margin:20px 0 24px;display:grid;gap:10px}
+.sr li{padding-left:26px;position:relative;font-weight:700}
+.sr li::before{content:"";position:absolute;left:0;top:.6em;width:14px;height:14px;border-radius:50%;background:var(--mint)}
+
+.doctor{display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.doctor img{border-radius:14px;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;width:100%;height:auto}
+.doctor h3{font-size:1.2rem;font-weight:900;color:var(--navy)}
+.doctor .role{color:var(--sub);font-size:.88rem;margin-bottom:10px}
+.doctor p{font-size:.95rem}
+
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+.faq summary{cursor:pointer;padding:18px 20px;font-weight:700;color:var(--navy);list-style:none;position:relative;padding-right:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:14px;font-size:1.4rem;color:var(--mint-strong)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding:0 20px 18px;color:var(--sub);font-size:.95rem}
+
+.contact{background:var(--navy);color:#fff;text-align:center}
+.contact .en{color:var(--mint)}
+.contact h2{font-size:clamp(1.5rem,3.6vw,2.2rem);font-weight:900;line-height:1.45;margin:10px 0 14px}
+.contact p{color:#c8d2de}
+.contact .btn{margin-top:28px;font-size:1.05rem;padding:18px 36px}
+.contact .small{font-size:.82rem;margin-top:14px;color:#9fb0c3}
+.contact ul{list-style:none;display:inline-grid;gap:6px;text-align:left;margin-top:18px;color:#e2e8f0;font-size:.95rem}
+.contact li::before{content:"・"}
+
+footer{background:#0b1320;color:#9fb0c3;font-size:.82rem;padding:24px 0}
+footer .row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+footer img{height:20px;width:auto;opacity:.85}
+footer a{color:#cfd8e3}
+
+/* v3 trust */
+.hero-facts{margin-top:22px;max-width:560px;grid-template-columns:1fr 1fr}
+.hero-facts div{padding:10px 14px}
+.hero-facts b{font-size:1.02rem}
+.hero-facts span{display:block;line-height:1.5}
+.hero .ease{font-size:.9rem;font-weight:700;color:var(--navy);margin-top:12px}
+.strip{background:var(--navy);color:#fff;padding:26px 0}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.strip-grid div{padding:4px 20px;border-left:1px solid rgba(255,255,255,.18)}
+.strip-grid div:first-child{border-left:0;padding-left:0}
+.strip-grid b{display:block;font-size:1.12rem;font-weight:900;color:var(--mint);line-height:1.4}
+.strip-grid span{display:block;font-size:.82rem;color:#c8d2de;line-height:1.6;margin-top:4px}
+@media (max-width:860px){
+  .strip-grid{grid-template-columns:1fr 1fr;gap:18px 0}
+  .strip-grid div:nth-child(3){border-left:0;padding-left:0}
+}
+
+/* v2 story */
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero-img img{border-radius:22px;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;box-shadow:0 20px 50px rgba(17,27,43,.12)}
+.hero .note{font-size:.85rem;color:var(--sub);margin-top:14px}
+.stat{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:#fff;border:2px solid var(--warn);border-radius:22px;padding:30px 34px;max-width:860px;margin:0 auto}
+.stat .num{font-size:clamp(3rem,9vw,4.6rem);font-weight:900;color:var(--warn);line-height:1;font-family:Montserrat,sans-serif}
+.stat .num small{font-size:.45em}
+.stat p{font-size:1.05rem;font-weight:700;color:var(--navy);line-height:1.7}
+.stat p span{display:block;font-weight:400;font-size:.82rem;color:var(--sub);margin-top:6px}
+.scene{max-width:860px;margin:28px auto 0;background:var(--warn-soft);border-radius:18px;padding:24px 28px}
+.scene h3{font-size:1.1rem;font-weight:900;color:var(--navy);margin-bottom:6px}
+.scene p{color:var(--ink);font-size:.98rem}
+.risks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.risk{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.risk h3{font-size:1.08rem;font-weight:900;color:var(--navy);margin-bottom:8px;line-height:1.5}
+.risk p{font-size:.92rem;color:var(--sub)}
+.sources{max-width:860px;margin:22px auto 0;font-size:.78rem;color:var(--sub)}
+.sources a{color:var(--sub)}
+.timeline{display:grid;gap:0;max-width:860px;margin:0 auto}
+.tl{display:grid;grid-template-columns:56px 1fr;gap:20px;position:relative;padding-bottom:28px}
+.tl:not(:last-child)::after{content:"";position:absolute;left:27px;top:56px;bottom:0;width:2px;background:var(--mint)}
+.tl .dot{width:56px;height:56px;border-radius:50%;background:var(--mint-strong);color:#fff;font-family:Montserrat,sans-serif;font-weight:800;font-size:1.2rem;display:flex;align-items:center;justify-content:center}
+.tl h3{font-size:1.2rem;font-weight:900;color:var(--navy);line-height:1.5;margin:10px 0 6px}
+.tl p{color:var(--sub);font-size:.96rem}
+.talk{max-width:860px;margin:12px auto 0;background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px 30px}
+.talk .label{font-size:.82rem;font-weight:700;color:var(--mint-strong)}
+.talk dl{display:grid;grid-template-columns:auto 1fr;gap:12px 14px;margin-top:14px}
+.talk dt{font-weight:900;color:var(--navy);white-space:nowrap}
+.talk dd{color:var(--ink)}
+.talk .after{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-weight:700;color:var(--navy)}
+.evidence{max-width:860px;margin:22px auto 0;font-size:.85rem;color:var(--sub);text-align:center}
+.relief{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.cards-4{grid-template-columns:repeat(2,1fr)}
+.hero .kicker{font-size:1.05rem;font-weight:700;color:var(--mint-strong);margin-top:14px}
+.after-box{max-width:860px;margin:18px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.after-box div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.after-box h4{font-size:.95rem;font-weight:900;color:var(--navy);margin-bottom:4px}
+.after-box p{font-size:.9rem;color:var(--sub)}
+.after-box .us{border:2px solid var(--mint-strong);background:var(--mint-soft)}
+.opt{margin-top:20px}
+.opt summary{cursor:pointer;font-weight:700;color:var(--navy);padding:14px 18px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.opt[open] summary{border-radius:14px 14px 0 0}
+.opt .inner{background:#fff;border:1px solid var(--line);border-top:0;border-radius:0 0 14px 14px;padding:10px 18px 18px}
+.why-now{max-width:760px;margin:22px auto 0;text-align:left;background:rgba(255,255,255,.06);border-radius:16px;padding:20px 24px}
+.why-now h3{font-size:1rem;font-weight:900;color:var(--mint);margin-bottom:6px}
+.why-now ul{margin-top:4px}
+.why-now li{color:#e2e8f0;padding-left:1em;text-indent:-1em}
 .nw{white-space:nowrap}
-
-/* relief */
-.relief .item{border:1px solid var(--rule);border-radius:4px;padding:34px;font-size:.88rem}
-.relief .item h3{font-family:var(--serif-ja);color:var(--ivory);font-weight:500;font-size:1.15rem;letter-spacing:.05em;line-height:1.7;margin:8px 0 10px}
-
-/* price */
-.reco{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;background:var(--night);color:var(--mist);border-radius:4px;padding:44px 48px}
-.reco h3{font-family:var(--serif-ja);color:var(--ivory);font-weight:500;font-size:1.45rem;letter-spacing:.06em;line-height:1.6;margin:14px 0 10px}
-.reco p{font-size:.88rem}
-.reco p+p{margin-top:10px;font-size:.8rem;opacity:.85}
-.reco .p{text-align:right;white-space:nowrap;font-family:var(--serif-ja);color:var(--ivory)}
-.reco .p small{display:block;font-family:var(--sans);font-size:.76rem;color:var(--sand)}
-.reco .p b{font-family:var(--serif-en);font-weight:400;font-size:5rem;line-height:1;color:var(--teal);margin-right:4px}
-.opt{margin-top:20px;background:#f7f6ef;border-radius:4px}
-.opt summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:22px 28px;font-family:var(--serif-ja);color:var(--ink);letter-spacing:.06em}
-.opt summary::-webkit-details-marker{display:none}
-.opt summary::after{content:"+";margin-left:auto;font-family:var(--serif-en);font-size:1.6rem;line-height:1;transition:transform .25s}
-.opt[open] summary::after{transform:rotate(45deg)}
-.opt .inner{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding:8px 28px 32px;border-top:1px solid var(--line)}
-.opt h3{font-family:var(--serif-ja);color:var(--ink);font-weight:500;font-size:1.05rem;letter-spacing:.06em;margin:22px 0 6px}
-.opt .price{margin:6px 0 16px}
-.opt .checks{font-size:.88rem;color:var(--ink)}
-.examples{margin-top:48px}
-.examples h3{font-family:var(--serif-ja);color:var(--ink);font-weight:500;font-size:1.1rem;letter-spacing:.06em;margin-bottom:14px}
-.tbl{width:100%;border-collapse:collapse;background:#f7f6ef;font-size:.9rem;color:var(--ink)}
-.tbl th,.tbl td{padding:16px 22px;text-align:left;border-bottom:1px solid var(--line)}
-.tbl thead th{background:var(--night);color:var(--sand);font-weight:500;font-size:.82rem;letter-spacing:.06em}
-.tbl thead th.us{background:var(--teal-deep);color:#fff}
-.tbl td.us{background:#e5efe9;font-weight:700}
-.tbl tbody tr:last-child th,.tbl tbody tr:last-child td{border-bottom:0}
-
-/* flow */
-.steps{grid-template-columns:repeat(5,1fr);gap:14px}
-
-/* doctor */
-.doctor{display:grid;grid-template-columns:280px 1fr;gap:56px;align-items:center}
-.doctor img{border-radius:4px;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;width:100%;height:auto}
-.doctor h3{font-family:var(--serif-ja);color:var(--ivory);font-weight:500;font-size:1.5rem;letter-spacing:.1em}
-.doctor .role{font-size:.8rem;margin:8px 0 22px;color:var(--sand)}
-
-/* sharoushi */
-.sr{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;border:1px solid var(--rule);border-radius:4px;padding:56px}
-.sr .checks li::before{border-color:var(--teal)}
-.sr .checks{color:var(--ivory)}
-.sr .btn{margin-top:28px}
-
-/* contact */
-.contact{text-align:left}
-.contact .ttl{justify-content:flex-start}
-.contact .ttl::before{display:none}
-.contact .ttl::after{display:block}
-.why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-.why > div{background:rgba(239,238,230,.06);border:1px solid var(--rule);border-radius:4px;padding:26px}
-.why h3{font-family:var(--serif-ja);color:var(--ivory);font-weight:500;font-size:1.02rem;letter-spacing:.06em;margin-bottom:12px}
-.why ul{list-style:none;display:grid;gap:8px;font-size:.84rem;line-height:1.85}
-.why li{padding-left:1em;text-indent:-1em}
-.why li::before{content:"・"}
-.contact .form-note{margin-top:36px}
-
-@media (max-width:1000px){
-  .story{grid-template-columns:1fr}
-  .story .illust{position:static;max-width:440px}
-  .steps{grid-template-columns:repeat(2,1fr)}
-  .doctor,.sr{grid-template-columns:1fr;gap:36px}
-  .doctor img{max-width:280px}
-  .why{grid-template-columns:1fr}
-  .opt .inner{grid-template-columns:1fr;gap:0}
+.stat .big{display:block;font-size:1.35rem;font-weight:900;color:var(--navy);margin-bottom:6px}
+.stat .detail{display:block;font-weight:400;font-size:.85rem;color:var(--sub);line-height:1.7;text-align:left}
+.reco{background:var(--navy);color:#fff;border-radius:24px;padding:32px;margin-bottom:24px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.reco .tag{display:inline-block;background:var(--mint);color:var(--navy);font-weight:900;font-size:.8rem;padding:4px 12px;border-radius:999px}
+.reco h3{font-size:1.35rem;font-weight:900;margin:10px 0 6px;line-height:1.5}
+.reco p{color:#c8d2de;font-size:.92rem}
+.reco .price{text-align:right;white-space:nowrap}
+.reco .price b{font-size:3rem;font-weight:900;color:var(--mint);line-height:1.1}
+.reco .price small{display:block;color:#c8d2de;font-size:.82rem}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:20px}
+  .hero-img{order:-1}
+  .hero-img img{aspect-ratio:2/1}
+  .hero h1{margin:12px 0}
+  .hero{padding-top:28px}
+  .risks{grid-template-columns:1fr}
+  .relief{grid-template-columns:1fr}
+  .cards-4{grid-template-columns:1fr}
+  .after-box{grid-template-columns:1fr}
+  .stat{grid-template-columns:1fr;text-align:center;padding:26px 22px}
+  .reco{grid-template-columns:1fr}
+  .reco .price{text-align:left}
 }
 @media (max-width:860px){
-  .stat,.reco{grid-template-columns:1fr;gap:20px;padding:32px 26px}
-  .reco .p{text-align:left}
+  section{padding:60px 0}
+  .cards{grid-template-columns:1fr}
+  .price-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .doctor{grid-template-columns:1fr}
+  .doctor img{max-width:200px}
+  .sr{padding:32px 22px}
+}
+@media (max-width:520px){
+  .hero-facts{grid-template-columns:1fr 1fr;gap:8px}
+  .hero-facts div{padding:8px 12px}
+  .hero-facts b{font-size:.9rem}
+  .hero-facts span{font-size:.72rem}
+  .hero .actions .btn{width:100%}
+  .amount b{font-size:2.4rem}
+  .compare{font-size:.86rem}
+  .compare th,.compare td{padding:12px 10px}
+}
+
+/* v4 site header（サイト全体の案内役）＋下部固定CTA */
+header{position:sticky;top:0;z-index:60;background:var(--navy)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px;padding-top:0;flex-wrap:nowrap}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;flex-shrink:0}
+.brand img,.nav .brand img{height:36px;width:auto}
+.brand .tagline{font-size:.78rem;font-weight:700;color:#c8d2de;line-height:1.3;padding-left:14px;border-left:1px solid rgba(255,255,255,.22);white-space:nowrap}
+header .container.nav{width:min(1200px,100% - 32px)}
+.gnav{margin-left:auto}
+.gnav ul{display:flex;gap:24px;list-style:none;color:#cfd8e3;font-size:.9rem;margin:0;padding:0;overflow:visible;width:auto;order:0}
+.gnav ul a{display:block;padding:6px 0;white-space:nowrap;text-decoration:none;color:inherit}
+.gnav ul a:hover,.gnav ul a.active,.gnav ul a[aria-current]{color:#fff}
+.gnav ul a.active,.gnav ul a[aria-current]{box-shadow:inset 0 -2px 0 var(--mint)}
+.gnav-cta{display:none}
+.nav .cta{white-space:nowrap;background:var(--mint-strong);color:#fff;padding:10px 20px;border-radius:999px;font-weight:700;font-size:.9rem;text-decoration:none;flex-shrink:0}
+.nav .cta:hover{background:#fff;color:var(--navy)}
+.menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.3);border-radius:10px;color:#fff;width:44px;height:44px;cursor:pointer;position:relative;flex-shrink:0}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{position:absolute;left:12px;width:18px;height:2px;background:#fff;border-radius:2px;transition:.2s;content:""}
+.menu-btn span{top:21px}.menu-btn span::before{top:-6px;left:0}.menu-btn span::after{top:6px;left:0}
+.menu-btn[aria-expanded="true"] span{background:transparent}
+.menu-btn[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.menu-btn[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+.cta-bar{position:fixed;left:0;right:0;bottom:0;z-index:55;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:10px;transform:translateY(110%);transition:transform .25s}
+.cta-bar.show{transform:none}
+.cta-bar a{flex:1;max-width:280px;text-align:center;padding:12px 10px;border-radius:999px;font-weight:700;font-size:.9rem;text-decoration:none;white-space:nowrap}
+.cta-bar .main{background:var(--navy);color:#fff}
+.cta-bar .sub{border:1.5px solid var(--navy);color:var(--navy);background:#fff}
+body{padding-bottom:72px}
+@media (max-width:1180px){
+  html{scroll-padding-top:76px}
+  .nav .cta{margin-left:auto}
+  .gnav{position:absolute;top:100%;left:0;right:0;background:#fff;box-shadow:0 18px 40px rgba(17,27,43,.18);display:none;padding:8px 16px 20px;margin:0}
+  .gnav.open{display:block}
+  .gnav ul{flex-direction:column;gap:0;color:var(--navy);font-size:1rem}
+  .gnav ul li{border-bottom:1px solid var(--line)}
+  .gnav ul a{padding:14px 4px;font-weight:700}
+  .gnav ul a:hover,.gnav ul a.active,.gnav ul a[aria-current]{color:var(--mint-strong);box-shadow:none}
+  .gnav-cta{display:grid;gap:10px;margin-top:16px}
+  .gnav-cta a{display:block;text-align:center;padding:14px;border-radius:999px;font-weight:700;text-decoration:none}
+  .gnav-cta .main{background:var(--navy);color:#fff}
+  .gnav-cta .sub{border:1.5px solid var(--navy);color:var(--navy)}
+  .menu-btn{display:block}
+  .nav{gap:10px}
 }
 @media (max-width:560px){
-  .hero{min-height:auto;padding-top:96px}
-  .hero .photo img{object-position:72% center}
-  .hero .photo::after{background:linear-gradient(0deg,rgba(7,27,36,1) 10%,rgba(7,27,36,.88) 55%,rgba(7,27,36,.45) 100%)}
-  .hero .body{padding-top:140px;padding-bottom:56px}
-  .hero .actions .btn{width:100%;justify-content:center}
-  .hero .tag{line-height:1.6}
-  .hero h1{font-size:1.5rem;letter-spacing:.04em}
-  .scene,.talk,.sr{padding:28px 22px}
-  .timeline li{grid-template-columns:1fr;gap:4px}
-  .talk dl{grid-template-columns:1fr;gap:4px}
-  .talk dd{margin-bottom:14px}
-  .steps{grid-template-columns:1fr}
-  .tbl th,.tbl td{padding:12px}
+  .nav{height:64px}
+  .brand img,.nav .brand img{height:28px}
+  .brand .tagline{display:none}
+  .nav .cta{padding:8px 14px;font-size:.8rem}
+  .cta-bar a{font-size:.84rem}
 }
+
+/* v5 自己紹介（トップページと同じ構成） */
+.message{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center}
+.message .photo{border-radius:24px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 10px 30px rgba(17,27,43,.08)}
+.message .photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.message h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:900;line-height:1.5;margin:8px 0 18px;color:var(--navy)}
+.message p{color:var(--sub);margin-bottom:14px}
+.message .sign{color:var(--ink);font-weight:700;margin-top:18px}
+.message .sign span{display:block;font-weight:400;font-size:.88rem;color:var(--sub)}
+@media (max-width:860px){.message{grid-template-columns:1fr;gap:28px}.message .photo{max-width:280px;margin-inline:auto}}
+
+/* v5 自己紹介（全ページ共通）の肩書き */
+.cred{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.cred div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.cred span{display:block;font-size:.78rem;color:var(--sub);line-height:1.5}
+.cred b{display:block;font-size:1rem;font-weight:900;color:var(--navy);line-height:1.5}
+@media (max-width:560px){.cred b{font-size:.9rem}.cred div{padding:10px 12px}}
+
+/* v5 冒頭：何のページかを先に伝える */
+.hero h1.page-title{font-size:clamp(1.45rem,3.2vw,2rem);line-height:1.5;margin:18px 0 10px;color:var(--navy)}
+.hero .catch{font-size:clamp(1.9rem,5vw,3rem);font-weight:900;line-height:1.38;color:var(--navy);margin:0 0 16px}
+.hero .catch em{font-style:normal;color:var(--mint-strong)}
+@media (max-width:860px){.hero h1.page-title{margin:12px 0 8px}}
+
+/* v5 強み：ワンストップ */
+.onestop{margin-top:20px;background:#fff;border:1.5px solid var(--mint-strong);border-radius:16px;padding:16px 18px;max-width:560px}
+.os-label{font-size:.8rem;font-weight:900;color:var(--mint-strong);letter-spacing:.06em}
+.os-flow{list-style:none;display:flex;align-items:center;gap:8px;margin:8px 0 10px;flex-wrap:wrap}
+.os-flow li{background:var(--navy);color:#fff;font-weight:700;font-size:.92rem;padding:6px 16px;border-radius:999px}
+.os-flow li:not(:last-child)::after{content:"→";color:var(--mint-strong);font-weight:900;margin-left:16px;margin-right:-8px}
+.os-flow li{position:relative}
+.os-flow li:not(:last-child){margin-right:22px}
+.os-flow li:not(:last-child)::after{position:absolute;right:-24px;top:50%;transform:translateY(-50%);margin:0}
+.os-text{font-size:.9rem;color:var(--ink);line-height:1.75}
+
+/* v6 規模を問わない＋義務化セクション */
+.badge-mint{background:var(--mint-soft);color:var(--mint-strong)}
+.obligation{background:#fff8f2}
+.obligation .sec-head h2{line-height:1.6}
+.obligation .sec-head p{max-width:44em;margin-inline:auto}
+.ob-line{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center;max-width:820px;margin:0 auto 44px}
+.ob-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.ob-box p{color:var(--ink);font-size:.98rem}
+.ob-box .when{font-weight:900;color:var(--sub);font-size:.85rem;margin-bottom:6px}
+.ob-next{border:2px solid var(--warn)}
+.ob-next .when{color:var(--warn)}
+.ob-next p b{color:var(--warn)}
+.ob-arrow{font-size:2rem;font-weight:900;color:var(--warn)}
+.ob-head{text-align:center;font-size:clamp(1.15rem,2.6vw,1.45rem);font-weight:900;color:var(--navy);margin-bottom:20px}
+.ob-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ob-cards div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.ob-cards .n{font-family:Montserrat,sans-serif;font-weight:800;color:var(--warn);font-size:1.3rem}
+.ob-cards h4{font-size:1.08rem;font-weight:900;color:var(--navy);margin:6px 0 6px;line-height:1.5}
+.ob-cards p{font-size:.92rem;color:var(--sub)}
+.ob-cta{text-align:center;margin-top:30px}
+@media (max-width:860px){
+  .ob-line{grid-template-columns:1fr;gap:8px}
+  .ob-arrow{transform:rotate(90deg);text-align:center;font-size:1.6rem}
+  .ob-cards{grid-template-columns:1fr}
+  .ob-cta .btn{width:100%}
+}
+
+/* v6 hero：写真を背景いっぱいに使う */
+.hero-v6{position:relative;padding:0;background:var(--navy);color:#fff;overflow:hidden;min-height:min(700px,calc(100vh - 76px));display:flex;align-items:center}
+.hv-bg{position:absolute;inset:0}
+.hv-bg img{width:100%;height:100%;object-fit:cover;object-position:72% 30%}
+.hv-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,27,43,.97) 0%,rgba(17,27,43,.92) 34%,rgba(17,27,43,.55) 56%,rgba(17,27,43,0) 76%)}
+.hv-inner{position:relative;z-index:1;padding:64px 0}
+.hv-text{max-width:540px}
+.hv-badge{display:inline-block;font-size:.85rem;font-weight:700;color:var(--mint);border:1px solid rgba(79,196,176,.5);padding:5px 14px;border-radius:999px}
+.hero-v6 h1.hv-title{font-size:clamp(2rem,4.2vw,2.9rem);font-weight:900;line-height:1.4;margin:18px 0 16px;color:#fff}
+.hero-v6 h1.hv-title em{font-style:normal;color:var(--mint)}
+.hv-lead{color:#d3dbe6;font-size:1.02rem;line-height:1.85}
+.hv-strength{margin-top:22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:16px 18px;backdrop-filter:blur(4px)}
+.hv-strength .os-label{color:var(--mint)}
+.hv-strength .os-flow li{background:var(--mint);color:var(--navy)}
+.hv-strength .os-flow li:not(:last-child)::after{color:var(--mint)}
+.hv-strength .os-text{color:#e2e8f0}
+.hero-v6 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hv-ghost{border:1.5px solid rgba(255,255,255,.45);color:#fff}
+.hv-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.hv-note{font-size:.84rem;color:#a9b6c6;margin-top:14px}
+.catch-band{padding:84px 0 76px;text-align:center;background:#fff}
+.catch-band .catch{font-size:clamp(1.9rem,5vw,3rem);font-weight:900;line-height:1.45;color:var(--navy)}
+.catch-band .catch em{font-style:normal;color:var(--mint-strong)}
+.catch-sub{margin-top:16px;font-weight:700;color:var(--sub);font-size:1.05rem}
+@media (max-width:860px){
+  .hero-v6{display:block;min-height:0}
+  .hv-bg{position:relative;height:auto;aspect-ratio:16/10}
+  .hv-bg img{object-position:68% 30%}
+  .hv-bg::after{background:linear-gradient(180deg,rgba(17,27,43,0) 45%,rgba(17,27,43,1) 100%)}
+  .hv-inner{padding:0 0 44px;margin-top:-28px}
+  .hero-v6 h1.hv-title{margin-top:14px}
+  .catch-band{padding:60px 0 52px}
+}
+
+/* v7 緑の楕円の文字は白 */
+.btn-mint{background:var(--mint-strong);color:#fff}
+.btn-mint:hover{background:#fff;color:var(--navy)}
+.reco .tag{background:var(--mint-strong);color:#fff}
+.hv-strength .os-flow li{background:var(--mint-strong);color:#fff}
+.hv-text{max-width:600px}
+.hero-v6 h1.hv-title em{display:inline-block}
 </style>
 <link rel="stylesheet" href="../assets/lp-light.css">
 <script type="application/ld+json">
@@ -244,175 +486,235 @@
 }
 </script>
 </head>
-<body class="textured">
+<body>
 
-<header class="site-head" id="head">
-  <div class="container inner">
-    <a href="../index.html" class="brand" aria-label="株式会社メドナビ トップへ"><img src="../images/logo-mark.svg" alt=""><span class="logo-txt"><span class="logo-en">Med<b>N</b>avi</span><span class="logo-ja">株式会社メドナビ</span></span></a>
-    <nav id="nav" aria-label="ページ内" hidden></nav>
-    <a href="#contact" class="btn btn-line small cta">無料で相談する</a>
-    <button class="menu-btn" id="menu" hidden aria-label="メニューを開く" aria-expanded="false" aria-controls="nav"><span></span></button>
+<header>
+  <div class="container nav">
+    <a href="../" class="brand" aria-label="株式会社メドナビ トップへ"><img src="../images/logo-mark.svg" alt=""><span class="logo-txt"><span class="logo-en">Med<b>N</b>avi</span><span class="logo-ja">株式会社メドナビ</span></span><span class="tagline">会社のかかりつけ産業医</span></a>
+    <nav class="gnav" id="gnav" aria-label="サイト内メニュー">
+      <ul>
+        <li><a href="../about/">私たちについて</a></li>
+        <li><a href="../service/">会社のかかりつけ産業医</a></li>
+        <li><a href="./" aria-current="page">ストレスチェック</a></li>
+        <li><a href="../spot/">スポット相談</a></li>
+        <li><a href="../kenko-keiei/">健康経営の認定サポート</a></li>
+      </ul>
+      <div class="gnav-cta">
+        <a href="#contact" class="main">無料相談を申し込む</a>
+        <a href="./" class="sub">ストレスチェック</a>
+      </div>
+    </nav>
+    <a href="#contact" class="cta">無料で相談</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開閉"><span></span></button>
   </div>
 </header>
 
 <main>
 <!-- HERO -->
-<section class="hero">
-  <div class="photo"><img src="../images/photos/consultation.jpg" alt="社員と相談する様子（イメージ）"></div>
-  <div class="container"><div class="body">
-    <span class="tag alert">2028年4月から、社員50人未満の事業場もストレスチェックが義務に</span>
-    <h1>会社が回っているのは、<br><em>社員が元気でいてくれる</em><br>からです。</h1>
-    <p class="kicker">その当たり前を、年に一度、数字で確かめませんか。</p>
-    <p class="lead">義務のストレスチェックを「やらされる検査」で終わらせず、職場の集計を社長と産業医で一緒に読み、来月からの一手を決める。検査から社長との振り返りまで、同じ医師が受け持ちます。</p>
-    <div class="actions">
-      <a href="#contact" class="btn btn-ivory">30分の無料相談</a>
-      <a href="#story" class="btn btn-line">社長が得られること</a>
+<section class="hero hero-v6">
+  <div class="hv-bg"><img src="../images/photos/consultation.jpg" alt="社員と相談する様子（イメージ）"></div>
+  <div class="container hv-inner">
+    <div class="hv-text">
+      <span class="hv-badge">2028年4月から、50人未満の事業場も義務に</span>
+      <h1 class="hv-title">あなたの会社の<br><span class="nw">ストレスチェック、</span><br><em>産業医にお任せください。</em></h1>
+      <p class="hv-lead">準備の書類づくりから、社員の受検、結果のお知らせ、社長への報告会まで。ストレスチェックを産業医がまとめて引き受けます。</p>
+      <div class="hv-strength">
+        <p class="os-label">メドナビの強み</p>
+        <ol class="os-flow"><li>実施</li><li>分析</li><li>職場改善</li></ol>
+        <p class="os-text">産業医がワンストップで、実施から分析、職場改善までつなげます。代表は経営大学院修士（MBA）。結果を会社の実務に落とし込む視点で、社長と次の一手を考えます。</p>
+      </div>
+      <div class="actions">
+        <a href="#contact" class="btn btn-mint">30分の無料相談</a>
+        <a href="#story" class="btn hv-ghost">社長が得られること</a>
+      </div>
+      <p class="hv-note">名古屋・愛知を中心に、オンラインでも対応しています。</p>
     </div>
-    <p class="note">名古屋・愛知を中心に、オンラインでも対応しています。</p>
-  </div></div>
+  </div>
+</section>
+
+<!-- CATCH -->
+<section class="catch-band">
+  <div class="container">
+    <p class="catch">会社が回るのは、<br><em>社員が元気だから。</em></p>
+    <p class="catch-sub">その当たり前を、年に一度、数字で確かめませんか。</p>
+  </div>
 </section>
 
 <!-- HONEST -->
-<section id="honest">
+<section class="alt" id="honest">
   <div class="container">
-    <div class="ttl rv"><h2 class="en">Honestly</h2><span class="ja">社長の本音</span></div>
-    <p class="lead-ja rv">正直、やらなくていいなら、<br>やりたくない。</p>
-    <p class="sub rv" style="margin-bottom:40px">そう感じている社長は、少なくないはずです。</p>
-    <div class="grid g4">
-      <div class="card rv"><p class="no">01</p><h3>手間がかかる</h3><div class="rule"></div><p>準備の書類、社員への案内、受けていない人への声かけ。本業で手一杯なのに、仕事がまた一つ増える。</p></div>
-      <div class="card rv"><p class="no">02</p><h3>お金を払って、何が残るのか</h3><div class="rule"></div><p>結果は社員本人にしか届かない。会社に残るのは、費用だけではないのか。</p></div>
-      <div class="card rv"><p class="no">03</p><h3>見たら、対応が増えそう</h3><div class="rule"></div><p>結果を見たら、面接や休職の対応が増えるのではないか。知らない方が楽かもしれない。</p></div>
-      <div class="card rv"><p class="no">04</p><h3>下手に触ると怖い</h3><div class="rule"></div><p>個人の結果、面接、休職。扱いを間違えたら、かえって問題になりそう。</p></div>
+    <div class="sec-head">
+      <span class="en">HONESTLY</span>
+      <h2>正直、ストレスチェックは<br>やらなくていいなら、やりたくない。</h2>
+      <p>そう感じている社長は、少なくないはずです。</p>
     </div>
-    <div class="bridge rv"><p class="lead-ja">その気持ちのまま「形だけ」で済ませると、<br><em>費用と手間だけが残ります。</em></p></div>
+    <div class="cards cards-4">
+      <div class="card"><div class="num">01</div><h3>手間がかかる</h3><p>準備の書類、社員への案内、受けていない人への声かけ。本業で手一杯なのに、仕事がまた一つ増える。</p></div>
+      <div class="card"><div class="num">02</div><h3>お金を払って、何が残るのか</h3><p>結果は社員本人にしか届かない。会社に残るのは、費用だけではないのか。</p></div>
+      <div class="card"><div class="num">03</div><h3>問題が見つかるのが怖い</h3><p>検査をしたら、高ストレスの社員が見つかり、面接や休職の対応に追われるのではないか。知らないままの方が楽かもしれない。</p></div>
+      <div class="card"><div class="num">04</div><h3>下手に触ると怖い</h3><p>個人の結果、面接、休職。扱いを間違えたら、かえって問題になりそう。</p></div>
+    </div>
+    <p class="bridge">その気持ちのまま「形だけ」で済ませると、<br><strong>費用と手間だけが残ります。</strong></p>
   </div>
 </section>
 
 <!-- RISK -->
-<section id="risk" style="padding-top:0">
+<section id="risk">
   <div class="container">
-    <div class="ttl rv"><h2 class="en">Risk</h2><span class="ja">見ないままにしておくと、失うかもしれないもの</span></div>
-    <div class="stat rv">
-      <div class="num">18.3<small>%</small></div>
-      <p><span class="big">社員30〜49人の事業所の、およそ5か所に1か所</span><span class="detail">メンタル不調で連続1か月以上休んだ人、または辞めた人がいた事業所の割合です（調査前の1年間：2024年11月〜2025年10月）。辞めた人がいた事業所だけでも8.1%（約12か所に1か所）。</span><span class="src">厚生労働省「令和7年 労働安全衛生調査（実態調査）」（2026年8月公表）</span></p>
+    <div class="sec-head">
+      <span class="en">RISK</span>
+      <h2>見ないままにしておくと、<br>失うかもしれないもの</h2>
     </div>
-    <div class="scene rv">
+    <div class="stat">
+      <div class="num">18.3<small>%</small></div>
+      <p><span class="big">社員30〜49人の事業所の、およそ5か所に1か所</span><span class="detail">メンタル不調で連続1か月以上休んだ人、または辞めた人がいた事業所の割合です（調査前の1年間：2024年11月〜2025年10月）。辞めた人がいた事業所だけでも8.1%（約12か所に1か所）。</span><span>厚生労働省「令和7年 労働安全衛生調査（実態調査）」（2026年8月公表）</span></p>
+    </div>
+    <div class="scene">
       <h3>30人の会社で、1人が1か月休むと</h3>
       <p>その人の1か月分の仕事、およそ160時間（1日8時間×20日の目安）を、残りの29人で分けて持つことになります。休みが3か月続けば約480時間です。残業が増え、次に疲れるのは、いちばん頑張っている人かもしれません。そのまま辞めてしまえば、仕事を知っている人を探して育て直すところからです。</p>
-      <p><strong>見ないままでも、職場の負担は減りません。</strong>「見たら対応が増えそう」と目をそらしている間にも負担は積み重なり、ある日突然の休職として表に出ます。早めに職場の数字を見ておく方が、対応はずっと軽くて済みます。</p>
+      <p style="margin-top:10px"><strong>見ないままでも、職場の負担は減りません。</strong>「問題が見つかるのが怖い」と目をそらしている間にも負担は積み重なり、ある日突然の休職として表に出ます。早めに職場の数字を見ておく方が、対応はずっと軽くて済みます。</p>
     </div>
-    <div class="grid g3 risks">
-      <div class="card rv"><h3>人が抜ける</h3><div class="rule"></div><p>休職や退職で、仕事を知っている人がいなくなる。代わりの人を探して育てるには、時間もお金もかかります。</p></div>
-      <div class="card rv"><h3>会社の責任を問われる</h3><div class="rule"></div><p>会社には、社員の心と体の健康に配慮する義務があります（労働契約法第5条）。精神障害の労災認定は、令和6年度に1,056件と初めて1,000件を超えました。</p></div>
-      <div class="card rv"><h3>直前になって慌てる</h3><div class="rule"></div><p>2028年4月から、50人未満の事業場でも実施が法律上の義務になります（労働安全衛生法の改正）。初めての年は、ご相談から報告会まで約3か月かかります。</p></div>
+    <div class="risks">
+      <div class="risk"><h3>人が抜ける</h3><p>休職や退職で、仕事を知っている人がいなくなる。代わりの人を探して育てるには、時間もお金もかかります。</p></div>
+      <div class="risk"><h3>会社の責任を問われる</h3><p>会社には、社員の心と体の健康に配慮する義務があります（労働契約法第5条）。精神障害の労災認定は、令和6年度に1,056件と初めて1,000件を超えました。</p></div>
+      <div class="risk"><h3>直前になって慌てる</h3><p>2028年4月から、50人未満の事業場でも実施が法律上の義務になります（労働安全衛生法の改正）。初めての年は、ご相談から報告会まで約3か月かかります。</p></div>
     </div>
-    <div class="bridge rv"><p class="lead-ja">見ないままにしておく本当の損失は、<br><em>職場の負担の偏りに気づく機会を逃すこと</em>です。</p></div>
-    <p class="sources rv">出典：<a href="https://www.mhlw.go.jp/toukei/list/dl/r07-46-50_gaikyo.pdf" target="_blank" rel="noopener">厚生労働省「令和7年 労働安全衛生調査（実態調査）結果の概況」</a>／<a href="https://www.mhlw.go.jp/stf/newpage_59039.html" target="_blank" rel="noopener">厚生労働省「令和6年度 過労死等の労災補償状況」（2025年6月公表）</a></p>
+    <p class="bridge">見ないままにしておく本当の損失は、<br><strong>職場の負担の偏りに気づく機会を逃すこと</strong>です。</p>
+    <p class="sources">出典：<a href="https://www.mhlw.go.jp/toukei/list/dl/r07-46-50_gaikyo.pdf" target="_blank" rel="noopener">厚生労働省「令和7年 労働安全衛生調査（実態調査）結果の概況」</a>／<a href="https://www.mhlw.go.jp/stf/newpage_59039.html" target="_blank" rel="noopener">厚生労働省「令和6年度 過労死等の労災補償状況」（2025年6月公表）</a></p>
   </div>
 </section>
 
 <!-- STORY -->
-<section class="on-light" id="story">
+<section class="alt" id="story">
   <div class="container">
-    <div class="ttl rv"><h2 class="en">Story</h2><span class="ja">社長が得られること</span></div>
-    <p class="lead-ja rv">ストレスチェックは、社長が<br>「職場の今」を知る、年に一度の機会です。</p>
-    <p class="sub rv" style="margin-bottom:48px">社員一人ひとりの結果は、原則として本人にだけ届きます（本人の同意や面接の申し出がある場合を除く）。でも、職場全体の集計は社長に届きます。メドナビは、そこから先を社長と一緒に考えます。</p>
-    <div class="story">
-      <ol class="timeline">
-        <li class="rv"><span class="no">#<b>01</b></span><div><h3>社員が、スマホで10分答える</h3><p>国が推奨する質問票に答えます。結果は医師から本人へ直接届き、セルフケアのアドバイスも添えます。</p></div></li>
-        <li class="rv"><span class="no">#<b>02</b></span><div><h3>職場の数字が、1枚になる</h3><p>「仕事の量」「仕事の裁量」「上司の支え」「同僚の支え」を全国平均と比べ、職場の健康リスクを1枚にまとめます（国の質問票の標準の見方です。10人以上の集団に限ります）。</p></div></li>
-        <li class="rv"><span class="no">#<b>03</b></span><div><h3>社長と産業医で、60分話す</h3><p>どこに負担が偏っているか、何が支えになっているかを一緒に読みます。数字の向こうに、毎日現場を回してくれている社員の顔が見えてきます。</p></div></li>
-        <li class="rv"><span class="no">#<b>04</b></span><div><h3>来月からできることを、1つ決める</h3><p>仕事の割り振り、残業の減らし方、相談しやすい仕組みづくり。大きな投資ではなく、職場の負担を軽くする小さな一手から始めます。</p></div></li>
-      </ol>
-      <div class="illust rv"><img src="../images/illust/meeting.svg" alt="職場の集計を社長と産業医で一緒に読む"></div>
+    <div class="sec-head">
+      <span class="en">STORY</span>
+      <h2>ストレスチェックは、社長が<br>「職場の今」を知る、年に一度の機会です。</h2>
+      <p>社員一人ひとりの結果は、原則として本人にだけ届きます（本人の同意や面接の申し出がある場合を除く）。でも、職場全体の集計は社長に届きます。<br>メドナビは、そこから先を社長と一緒に考えます。</p>
     </div>
-    <div class="talk rv">
+    <div class="timeline">
+      <div class="tl"><div class="dot">1</div><div><h3>社員が、スマホで10分答える</h3><p>国が推奨する質問票に答えます。結果は医師から本人へ直接届き、セルフケアのアドバイスも添えます。</p></div></div>
+      <div class="tl"><div class="dot">2</div><div><h3>職場の数字が、1枚になる</h3><p>「仕事の量」「仕事の裁量」「上司の支え」「同僚の支え」を全国平均と比べ、職場の健康リスクを1枚にまとめます（国の質問票の標準の見方です。10人以上の集団に限ります）。</p></div></div>
+      <div class="tl"><div class="dot">3</div><div><h3>社長と産業医で、60分話す</h3><p>どこに負担が偏っているか、何が支えになっているかを一緒に読みます。数字の向こうに、毎日現場を回してくれている社員の顔が見えてきます。</p></div></div>
+      <div class="tl"><div class="dot">4</div><div><h3>来月からできることを、1つ決める</h3><p>仕事の割り振り、残業の減らし方、相談しやすい仕組みづくり。大きな投資ではなく、職場の負担を軽くする小さな一手から始めます。</p></div></div>
+    </div>
+    <div class="talk">
       <span class="label">たとえば、こんな会話になります（説明のための例です）</span>
       <dl>
         <dt>社長</dt><dd>うちは仲がいいから、大丈夫だと思っていました。</dd>
-        <dt class="dr">医師</dt><dd>たしかに「同僚の支え」は全国平均より高いですね。一方で「仕事の量」の負担は高めです。忙しさを、社員同士の支え合いで何とか回しているのかもしれません。</dd>
+        <dt>医師</dt><dd>たしかに「同僚の支え」は全国平均より高いですね。一方で「仕事の量」の負担は高めです。忙しさを、社員同士の支え合いで何とか回しているのかもしれません。</dd>
         <dt>社長</dt><dd>……あいつらが<span class="nw">踏ん張って</span>くれていたから、<span class="nw">回っていたのか。</span></dd>
       </dl>
       <p class="after">→ たとえば、繁忙期の仕事の割り振りを見直す、といった次の一手を決めます。翌年のストレスチェックでは、「仕事の量」の数字がどう変わったかを、また一緒に確かめます。</p>
     </div>
-    <div class="sub-head rv">
-      <p class="lead-ja" style="font-size:clamp(1.2rem,2.3vw,1.55rem)">社長が手にするのは、<br>「人が辞めない・休まない職場」への手がかり</p>
-      <p class="sub">社員が元気でいれば、休む人や辞める人が減り、採用や育て直しにかける時間とお金が減ります。忙しさの偏りが見えれば、仕事の割り振りを変えて、同じ人数でも回る職場に近づけます。年に一度の数字は、その変化を確かめる物差しになります。</p>
+    <div class="sec-head" style="margin:44px 0 0">
+      <h2 style="font-size:clamp(1.25rem,2.8vw,1.6rem)">社長が手にするのは、「人が辞めない・休まない職場」への手がかり</h2>
+      <p>社員が元気でいれば、休む人や辞める人が減り、採用や育て直しにかける時間とお金が減ります。忙しさの偏りが見えれば、仕事の割り振りを変えて、同じ人数でも回る職場に近づけます。年に一度の数字は、その変化を確かめる物差しになります。</p>
     </div>
-    <div class="grid g2 compare2">
-      <div class="card rv"><h3>検査だけの場合</h3><p>職場の集計表を受け取って終わり。数字の読み方と、次に何をするかは会社で考えます。</p></div>
-      <div class="card us rv"><h3>検査＋社長との報告会</h3><p>集計を医師と一緒に読み、来月からの一手を1つ決めるところまで。翌年、その変化を数字で確かめられます。</p></div>
+    <div class="after-box">
+      <div><h4>検査だけの場合</h4><p>職場の集計表を受け取って終わり。数字の読み方と、次に何をするかは会社で考えます。</p></div>
+      <div class="us"><h4>検査＋社長との報告会</h4><p>集計を医師と一緒に読み、来月からの一手を1つ決めるところまで。翌年、その変化を数字で確かめられます。</p></div>
     </div>
-    <p class="evidence rv">職場の環境を見直す取り組みは、個人向けの対策に比べて効果が長続きしやすいと報告されています（研究の系統的レビュー。<a href="https://www.mhlw.go.jp/content/11201250/001249059.pdf" target="_blank" rel="noopener">厚生労働省 検討会資料「ストレスチェックの効果に関する調査研究結果等」</a>、2024年4月）。</p>
+    <p class="evidence">職場の環境を見直す取り組みは、個人向けの対策に比べて効果が長続きしやすいと報告されています（研究の系統的レビュー。<a href="https://www.mhlw.go.jp/content/11201250/001249059.pdf" target="_blank" rel="noopener">厚生労働省 検討会資料「ストレスチェックの効果に関する調査研究結果等」</a>、2024年4月）。</p>
+  </div>
+</section>
+
+<!-- OBLIGATION：50人未満の義務化 -->
+<section id="obligation" class="obligation">
+  <div class="container">
+    <div class="sec-head">
+      <span class="en">DID YOU KNOW</span>
+      <h2>ご存知ですか？<br>2028年4月から、社員50人未満の事業場も<br>ストレスチェックが義務になります。</h2>
+      <p>社員50人以上の事業場では、すでに年1回の実施が義務です。法律の改正で、その対象がすべての事業場に広がります。人数は会社全体ではなく、本社・支店・営業所などの事業場ごとに数えます。</p>
+    </div>
+    <div class="ob-line">
+      <div class="ob-box"><p class="when">いま</p><p><b>50人以上</b>の事業場：義務</p><p><b>50人未満</b>の事業場：努力義務</p></div>
+      <div class="ob-arrow" aria-hidden="true">→</div>
+      <div class="ob-box ob-next"><p class="when">2028年4月から</p><p><b>すべての事業場</b>で義務</p></div>
+    </div>
+    <h3 class="ob-head">50人未満の会社こそ、早めの導入をおすすめします</h3>
+    <div class="ob-cards">
+      <div><span class="n">01</span><h4>前の年と比べられる</h4><p>義務化の前年（2027年度）に一度やっておくと、義務の年は2年目になります。前の年の数字と比べて、職場の変化が分かります。</p></div>
+      <div><span class="n">02</span><h4>慌ただしい時期を避けられる</h4><p>初めての年は、ご相談から報告会まで約3か月かかります。義務化の直前を避けて、余裕をもって段取りできます。</p></div>
+      <div><span class="n">03</span><h4>不調の前触れに早く気づける</h4><p>社員30〜49人の事業所の約5か所に1か所で、メンタル不調による長期の休みや退職がありました。早く職場の数字を見ておくほど、対応は軽く済みます。</p></div>
+    </div>
+    <div class="ob-cta"><a href="#contact" class="btn btn-primary">自社がいつから対象か、無料相談で確かめる</a></div>
   </div>
 </section>
 
 <!-- RELIEF -->
 <section id="relief">
   <div class="container">
-    <div class="ttl rv"><h2 class="en">Relief</h2><span class="ja">医師が引き受けること</span></div>
-    <p class="lead-ja rv" style="margin-bottom:40px">社長の手間と心配は、<br>医師が引き受けます。</p>
-    <div class="grid g2 relief">
-      <div class="item rv"><span class="no">#<b>01</b></span><h3>担当者がいない会社でも回ります</h3><p>会社の方針、社内ルール、実施計画、社員への案内文、受けていない人への声かけの文面まで、メドナビがひな形を用意します。会社の方（社長か事務の方）がするのは、その文面を社員に配ることが中心です。実施者は医師が務めます。</p></div>
-      <div class="item rv"><span class="no">#<b>02</b></span><h3>社員の秘密は、医師が守る</h3><p>結果は本人へ直接届きます。会社に届くのは、受けたかどうかと10人以上の集団の集計です（本人が同意した場合と、面接を申し出た場合を除く）。だから社員が安心して答えられます。</p></div>
-      <div class="item rv"><span class="no">#<b>03</b></span><h3>面接の費用が、勝手に増えない</h3><p>高ストレスの方には面接を勧め、申し出があれば会社にお知らせします。面接するのは、会社からご依頼いただいた分だけ（1回2万円）。頼む先は会社が選べます。</p></div>
-      <div class="item rv"><span class="no">#<b>04</b></span><h3>休職・復職まで、同じ医師が</h3><p>面接のあとに休職や復職の判断が必要になっても、職場の事情を知っている同じ医師が続けて相談に乗ります。</p></div>
+    <div class="sec-head">
+      <span class="en">RELIEF</span>
+      <h2>社長の手間と心配は、<br>医師が引き受けます。</h2>
+    </div>
+    <div class="relief">
+      <div class="point"><div class="n">01</div><div><h3>担当者がいない会社でも回ります</h3><p>会社の方針、社内ルール、実施計画、社員への案内文、受けていない人への声かけの文面まで、メドナビがひな形を用意します。会社の方（社長か事務の方）がするのは、その文面を社員に配ることが中心です。実施者は医師が務めます。</p></div></div>
+      <div class="point"><div class="n">02</div><div><h3>社員の秘密は、医師が守る</h3><p>結果は本人へ直接届きます。会社に届くのは、受けたかどうかと10人以上の集団の集計です（本人が同意した場合と、面接を申し出た場合を除く）。だから社員が安心して答えられます。</p></div></div>
+      <div class="point"><div class="n">03</div><div><h3>面接の費用が、勝手に増えない</h3><p>高ストレスの方には面接を勧め、申し出があれば会社にお知らせします。面接するのは、会社からご依頼いただいた分だけ（1回2万円）。頼む先は会社が選べます。</p></div></div>
+      <div class="point"><div class="n">04</div><div><h3>休職・復職まで、同じ医師が</h3><p>面接のあとに休職や復職の判断が必要になっても、職場の事情を知っている同じ医師が続けて相談に乗ります。</p></div></div>
     </div>
   </div>
 </section>
 
 <!-- PRICE -->
-<section class="on-light" id="price">
+<section class="alt" id="price">
   <div class="container">
-    <div class="ttl rv"><h2 class="en">Price</h2><span class="ja">料金（税別）</span></div>
-    <div class="reco rv">
-      <div>
-        <span class="tag teal">おすすめ</span>
-        <h3>ストレスチェック＋社長との報告会</h3>
-        <p>検査から、職場の集計を社長と一緒に読む60分までをセットに。社長に出ていただくのは、最初のご相談30分と報告会60分が中心です（準備の書類はひな形をお渡しし、担当の方と進めます）。</p>
-        <p>内訳：ストレスチェック 2.5万円（1人500円・最低2.5万円）＋集団分析の報告会 3万円。集団分析は10人以上の集団に限るため、社員10人以上の事業場向けです。</p>
-      </div>
-      <div class="p"><small>社員49人までの場合</small><b>5.5</b>万円</div>
+    <div class="sec-head">
+      <span class="en">PRICE</span>
+      <h2>料金（税別）</h2>
     </div>
-    <details class="opt rv">
+    <div class="reco">
+      <div>
+        <span class="tag">おすすめ</span>
+        <h3>ストレスチェック＋社長との報告会</h3>
+        <p>検査から、職場の集計を社長と一緒に読む60分までをセットに。社長に出ていただくのは、最初のご相談30分と報告会60分が中心です（準備の書類はひな形をお渡しし、担当の方と進めます）。<br>内訳：ストレスチェック 2.5万円（1人500円・最低2.5万円）＋集団分析の報告会 3万円。集団分析は10人以上の集団に限るため、社員10人以上の事業場向けです。</p>
+      </div>
+      <div class="price"><small>社員49人までの場合</small><b>5.5</b>万円</div>
+    </div>
+    <details class="opt">
       <summary>基本料金とオプションの一覧を見る</summary>
       <div class="inner">
-        <div>
-          <h3>ストレスチェック 実施者込み</h3>
-          <p class="price">1人<b>500</b>円<small>最低料金 2.5万円（社員50人までは一律2.5万円）</small></p>
-          <ul class="checks">
-            <li>医師が実施者</li>
-            <li>準備書類のひな形（方針・規程・案内文など）</li>
-            <li>Web受検（57項目／23項目の簡易版）</li>
-            <li>高ストレス者の判定と本人への通知</li>
-            <li>高ストレス者への面接の勧め</li>
-            <li>集団分析の報告書（10人以上の集団）</li>
-            <li>個人結果の5年保存</li>
-          </ul>
-        </div>
-        <div>
-          <h3>オプション</h3>
-          <ul class="rows">
-            <li><span>集団分析の報告会（社長・担当者と60分）</span><b>1回 3万円</b></li>
-            <li><span>医師の面接指導（意見書込み・オンライン可。会社のご依頼ごと）</span><b>1回 2万円</b></li>
-            <li><span>面接指導のみ（他社で受検した会社）</span><b>1回 2万円</b></li>
-            <li><span>休職・復職の面談</span><b>1件 3万円</b></li>
-            <li><span>部署別の分析（10人以上の部署）</span><b>1部署 5,000円</b></li>
-            <li><span>紙での実施（印刷・封入・郵送込み）</span><b>1人 400円を加算</b></li>
-            <li><span>労基署への報告書の作成（50人以上）</span><b>1万円</b></li>
-            <li><span>多言語対応</span><b>要相談</b></li>
-          </ul>
-        </div>
+    <div class="price-grid">
+      <div class="price-main">
+        <h3>ストレスチェック 実施者込み</h3>
+        <div class="amount">1人<b>500</b>円<small>最低料金 2.5万円（社員50人までは一律2.5万円）</small></div>
+        <ul>
+          <li>医師が実施者</li>
+          <li>準備書類のひな形（方針・規程・案内文など）</li>
+          <li>Web受検（57項目／23項目の簡易版）</li>
+          <li>高ストレス者の判定と本人への通知</li>
+          <li>高ストレス者への面接の勧め</li>
+          <li>集団分析の報告書（10人以上の集団）</li>
+          <li>個人結果の5年保存</li>
+        </ul>
+      </div>
+      <div class="price-sub">
+        <h3>オプション</h3>
+        <table>
+          <tr><td>集団分析の報告会（社長・担当者と60分）</td><td>1回 3万円</td></tr>
+          <tr><td>医師の面接指導（意見書込み・オンライン可。会社のご依頼ごと）</td><td>1回 2万円</td></tr>
+          <tr><td>面接指導のみ（他社で受検した会社）</td><td>1回 2万円</td></tr>
+          <tr><td>休職・復職の面談</td><td>1件 3万円</td></tr>
+          <tr><td>部署別の分析（10人以上の部署）</td><td>1部署 5,000円</td></tr>
+          <tr><td>紙での実施（印刷・封入・郵送込み）</td><td>1人 400円を加算</td></tr>
+          <tr><td>労基署への報告書の作成（50人以上）</td><td>1万円</td></tr>
+          <tr><td>多言語対応</td><td>要相談</td></tr>
+        </table>
+      </div>
+    </div>
       </div>
     </details>
-    <div class="examples rv">
+    <div class="examples">
       <h3>総額の例（Web受検・税別）</h3>
-      <div style="overflow-x:auto">
-        <table class="tbl">
+      <div class="table-wrap">
+        <table class="compare">
           <thead><tr><th>社員数</th><th>検査のみ</th><th class="us">検査＋報告会</th></tr></thead>
           <tbody>
             <tr><th>20人</th><td>2.5万円</td><td class="us">5.5万円</td></tr>
             <tr><th>49人</th><td>2.5万円</td><td class="us">5.5万円</td></tr>
+            <tr><th>100人</th><td>5万円</td><td class="us">8万円</td></tr>
           </tbody>
         </table>
       </div>
@@ -424,114 +726,118 @@
 <!-- FLOW -->
 <section id="flow">
   <div class="container">
-    <div class="ttl rv"><h2 class="en">Flow</h2><span class="ja">ご相談から報告会までの流れ</span></div>
-    <p class="sub rv" style="margin:-20px 0 40px">ご相談から報告会まで、約3か月が目安です（日程の詳細は、お見積りの際にサービス内容事前説明書でご説明します）。</p>
-    <ol class="steps">
-      <li class="rv"><h3>ご相談・お見積り</h3><p>社員数と実施したい時期をお知らせください。オンラインで30分ほどお話しします。</p></li>
-      <li class="rv"><h3>準備</h3><p>ひな形をもとに、方針・社内ルール・案内文を整えます。社員の意見を聞く場の資料もお渡しします。</p></li>
-      <li class="rv"><h3>受検</h3><p>社員がWebで回答します。会社には、受けたかどうかだけをお知らせします。</p></li>
-      <li class="rv"><h3>結果の通知・面接</h3><p>医師が本人に結果を届け、高ストレスの方に面接を勧めます。申し出があれば会社にお知らせし、会社が頼む先を選んでご依頼ください。</p></li>
-      <li class="rv"><h3>社長との報告会</h3><p>職場の集計を1枚にまとめ、社長と60分で読み、次の一手を決めます。</p></li>
-    </ol>
+    <div class="sec-head">
+      <span class="en">FLOW</span>
+      <h2>ご相談から報告会までの流れ</h2>
+      <p>ご相談から報告会まで、約3か月が目安です（日程の詳細は、お見積りの際にサービス内容事前説明書でご説明します）。</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>ご相談・お見積り</h3><p>社員数と実施したい時期をお知らせください。オンラインで30分ほどお話しします。</p></div>
+      <div class="step"><h3>準備</h3><p>ひな形をもとに、方針・社内ルール・案内文を整えます。社員の意見を聞く場の資料もお渡しします。</p></div>
+      <div class="step"><h3>受検</h3><p>社員がWebで回答します。会社には、受けたかどうかだけをお知らせします。</p></div>
+      <div class="step"><h3>結果の通知・面接</h3><p>医師が本人に結果を届け、高ストレスの方に面接を勧めます。申し出があれば会社にお知らせし、会社が頼む先を選んでご依頼ください。</p></div>
+      <div class="step"><h3>社長との報告会</h3><p>職場の集計を1枚にまとめ、社長と60分で読み、次の一手を決めます。</p></div>
+    </div>
   </div>
 </section>
 
 <!-- DOCTOR -->
-<section id="doctor" style="background:var(--night-2)">
-  <div class="container">
-    <div class="ttl rv"><h2 class="en">Doctor</h2><span class="ja">担当する医師</span></div>
-    <div class="doctor">
-      <img class="rv" src="../images/representative.jpg" alt="代表 磯部 輝紀" width="750" height="1000" loading="lazy">
-      <div class="rv">
-        <h3>磯部 輝紀（いそべ てるき）</h3>
-        <p class="role">株式会社メドナビ（設立準備中）代表／医師（産業医・総合診療科医・泌尿器科専門医）</p>
-        <p>名古屋を拠点に、産業医として中小企業の社員と面談しています。ストレスチェックを「義務だからやる検査」で終わらせず、社長が職場の今を知り、社員の働きやすさを考えるきっかけにしたいと考えています。検査、面接、社長との報告会、その後の相談まで、同じ医師が続けて受け持ちます。</p>
+<section class="alt" id="doctor">
+  <div class="container message">
+    <div class="photo"><img src="../images/representative.jpg" alt="代表 磯部 輝紀" width="750" height="1000" loading="lazy"></div>
+    <div>
+      <span class="en">DOCTOR</span>
+      <h2>担当する医師</h2>
+      <p>名古屋を拠点に、産業医として中小企業の社員と面談しています。ストレスチェックを「義務だからやる検査」で終わらせず、社長が職場の今を知り、社員の働きやすさを考えるきっかけにしたいと考えています。検査、面接、社長との報告会、その後の相談まで、同じ医師が続けて受け持ちます。</p>
+      <p>経営大学院でMBAを取得しました。ストレスチェックの結果を数字の説明で終わらせず、仕事の割り振りや人の配置など、会社の実務につなげる視点で社長と話し合います。</p>
+      <p class="sign">代表　磯部 輝紀（いそべ てるき）<span>株式会社メドナビ（設立準備中）／医師（産業医・総合診療科医・泌尿器科専門医）</span></p>
+      <div class="cred">
+        <div><span>産業医面談</span><b>500件以上</b></div>
+        <div><span>資格</span><b>健康経営アドバイザー</b></div>
+        <div><span>学位</span><b>経営大学院 修士（MBA）</b></div>
+        <div><span>担当企業</span><b>製造業からサービス業まで</b></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- FAQ -->
-<section id="faq" class="on-light">
-  <div class="container narrow">
-    <div class="ttl rv"><h2 class="en">Q&amp;A</h2><span class="ja">よくあるご質問</span></div>
-    <div class="faq rv">
-      <details><summary>社員50人未満の会社も、ストレスチェックは義務になりますか？</summary><p>はい。法律の改正により、2028年4月1日から50人未満の事業場でも実施が義務になります。人数は会社全体ではなく、本社・支店・営業所などの事業場ごとに数えます。国は小規模な事業場に、社員のプライバシーを守るため外部への委託を勧めています。</p></details>
-      <details><summary>会社は社員のストレスチェックの結果を見られますか？</summary><p>原則として見られません。結果は医師から本人に直接届きます。会社にお渡しするのは、受検したかどうか、10人以上の集団ごとの集計、本人が同意した場合や面接指導を申し出た場合の結果と医師の意見です。</p></details>
-      <details><summary>社長との報告会では、何をするのですか？</summary><p>集団分析の結果（10人以上の集団の集計）を、医師と社長・担当者で60分ほど一緒に読みます。どこに負担が偏っているか、何が支えになっているかを確かめ、来月からできることを1つ決めます。個人が特定される話はしません。</p></details>
-      <details><summary>面接の料金が、会社の知らないうちにかかることはありませんか？</summary><p>ありません。面接は、本人の申し出があり、会社からメドナビに1件ずつご依頼いただいた場合にだけ行います。申し出があれば会社にお知らせします。なお、面接指導の対象となった方（高ストレスと判定され、医師が面接を必要と認めた方）から申し出があった場合、会社は医師による面接指導を行う必要があります（労働安全衛生法第66条の10。50人未満の事業場は2028年4月から義務）。頼む先は会社が選べます（地域産業保健センターなら無料です）。</p></details>
-      <details><summary>社員に受検を義務づけてもいいですか？</summary><p>社員に受検の義務はありません。受けるよう勧めることはできますが、受けないこと、結果の提供に同意しないこと、面接を申し出ないことを理由に不利益な扱いをすることは禁じられています。</p></details>
-      <details><summary>他社でストレスチェックを受けています。面接指導だけ頼めますか？</summary><p>はい。1回2万円（税別・意見書込み）で、面接指導だけをお引き受けします。</p></details>
-      <details><summary>ストレスチェックで、うつ病などの病気が分かりますか？</summary><p>ストレスチェックは病気を診断する検査ではありません。社員が自分のストレスの状態に気づき、必要なときに医師に相談し、職場の改善につなげるための仕組みです。</p></details>
-      <details><summary>名古屋・愛知以外の会社でも頼めますか？</summary><p>受検、面接、報告会はオンラインで行えるため、ご相談ください。訪問が必要な場合は、愛知県内を中心にお引き受けしています。</p></details>
-      <details><summary>今の産業医がいます。それでも頼めますか？</summary><p>はい。今の産業医の先生に共同実施者として入っていただく形もとれます。まずはご相談ください。</p></details>
+<section id="faq">
+  <div class="container faq">
+    <div class="sec-head">
+      <span class="en">FAQ</span>
+      <h2>よくあるご質問</h2>
     </div>
+    <details><summary>社員50人未満の会社も、ストレスチェックは義務になりますか？</summary><p>はい。法律の改正により、2028年4月1日から50人未満の事業場でも実施が義務になります。人数は会社全体ではなく、本社・支店・営業所などの事業場ごとに数えます。国は小規模な事業場に、社員のプライバシーを守るため外部への委託を勧めています。</p></details>
+    <details><summary>会社は社員のストレスチェックの結果を見られますか？</summary><p>原則として見られません。結果は医師から本人に直接届きます。会社にお渡しするのは、受検したかどうか、10人以上の集団ごとの集計、本人が同意した場合や面接指導を申し出た場合の結果と医師の意見です。</p></details>
+    <details><summary>社長との報告会では、何をするのですか？</summary><p>集団分析の結果（10人以上の集団の集計）を、医師と社長・担当者で60分ほど一緒に読みます。どこに負担が偏っているか、何が支えになっているかを確かめ、来月からできることを1つ決めます。個人が特定される話はしません。</p></details>
+    <details><summary>面接の料金が、会社の知らないうちにかかることはありませんか？</summary><p>ありません。面接は、本人の申し出があり、会社からメドナビに1件ずつご依頼いただいた場合にだけ行います。申し出があれば会社にお知らせします。なお、面接指導の対象となった方（高ストレスと判定され、医師が面接を必要と認めた方）から申し出があった場合、会社は医師による面接指導を行う必要があります（労働安全衛生法第66条の10。50人未満の事業場は2028年4月から義務）。頼む先は会社が選べます（地域産業保健センターなら無料です）。</p></details>
+    <details><summary>社員に受検を義務づけてもいいですか？</summary><p>社員に受検の義務はありません。受けるよう勧めることはできますが、受けないこと、結果の提供に同意しないこと、面接を申し出ないことを理由に不利益な扱いをすることは禁じられています。</p></details>
+    <details><summary>他社でストレスチェックを受けています。面接指導だけ頼めますか？</summary><p>はい。1回2万円（税別・意見書込み）で、面接指導だけをお引き受けします。</p></details>
+    <details><summary>ストレスチェックで、うつ病などの病気が分かりますか？</summary><p>ストレスチェックは病気を診断する検査ではありません。社員が自分のストレスの状態に気づき、必要なときに医師に相談し、職場の改善につなげるための仕組みです。</p></details>
+    <details><summary>名古屋・愛知以外の会社でも頼めますか？</summary><p>受検、面接、報告会はオンラインで行えるため、ご相談ください。訪問が必要な場合は、愛知県内を中心にお引き受けしています。</p></details>
+    <details><summary>今の産業医がいます。それでも頼めますか？</summary><p>はい。今の産業医の先生に共同実施者として入っていただく形もとれます。まずはご相談ください。</p></details>
   </div>
 </section>
 
 <!-- FOR SR -->
 <section id="sharoushi">
   <div class="container">
-    <div class="ttl rv"><h2 class="en">For Labor Consultants</h2><span class="ja">社会保険労務士の先生へ</span></div>
-    <div class="sr rv">
-      <div>
-        <p class="sub" style="margin-top:0">顧問先から「ストレスチェックはどうすればいいか」と聞かれたときの相談先として、ご紹介いただけます。メドナビが受け持つのは医療の部分だけです。</p>
-      </div>
-      <div>
-        <ul class="checks">
-          <li>社内ルール・就業規則の見直しは、先生のお仕事のまま</li>
-          <li>他社で検査を受けた顧問先も、面接指導だけ1回2万円でお引き受け</li>
-          <li>休職・復職の判断が必要なときも、医師として意見をお出しします</li>
-        </ul>
-        <a href="#contact" class="btn btn-line">先生向けの資料を請求する</a>
-      </div>
+    <div class="sr">
+      <span class="en">FOR LABOR CONSULTANTS</span>
+      <h2>社会保険労務士の先生へ</h2>
+      <p>顧問先から「ストレスチェックはどうすればいいか」と聞かれたときの相談先として、ご紹介いただけます。メドナビが受け持つのは医療の部分だけです。</p>
+      <ul>
+        <li>社内ルール・就業規則の見直しは、先生のお仕事のまま</li>
+        <li>他社で検査を受けた顧問先も、面接指導だけ1回2万円でお引き受け</li>
+        <li>休職・復職の判断が必要なときも、医師として意見をお出しします</li>
+      </ul>
+      <a href="#contact" class="btn btn-mint">先生向けの資料を請求する</a>
     </div>
   </div>
 </section>
 
 <!-- CONTACT -->
 <section id="contact" class="contact">
-  <div class="container rv">
-    <div class="ttl"><h2 class="en">Contact</h2><span class="ja">無料相談</span></div>
-    <p class="lead-ja">まずは30分、<br>職場のことを聞かせてください。</p>
+  <div class="container">
+    <span class="en">CONTACT</span>
+    <h2>まずは30分、<br>職場のことを聞かせてください。</h2>
     <p>「何から始めればいいか」だけのご相談でもかまいません。</p>
-    <div class="why">
-      <div>
-        <h3>30分の相談で分かること</h3>
-        <ul>
-          <li>自社のどの事業場が、いつから義務の対象になるか</li>
-          <li>いつまでに、何を準備すればよいか</li>
-          <li>面接まで含めて、自社の場合の費用が最大でいくらになるか</li>
-        </ul>
-      </div>
-      <div>
-        <h3>相談のあとにお渡しするもの</h3>
-        <ul>
-          <li>事業場ごとに「いつまでに、何をするか」をまとめた予定表（1枚）</li>
-        </ul>
-      </div>
-      <div>
-        <h3>義務になる前に始める理由</h3>
-        <ul>
-          <li>義務化の前年（2027年度）に一度やっておくと、義務の年は2年目として、前の年の数字と比べて職場の変化が分かります</li>
-          <li>初めての年の段取り（ご相談から報告会まで約3か月）を、義務化直前の慌ただしい時期を避けて進められます</li>
-        </ul>
-      </div>
+    <div class="why-now">
+      <h3>30分の相談で分かること</h3>
+      <ul>
+        <li>自社のどの事業場が、いつから義務の対象になるか</li>
+        <li>いつまでに、何を準備すればよいか</li>
+        <li>面接まで含めて、自社の場合の費用が最大でいくらになるか</li>
+      </ul>
+      <h3 style="margin-top:14px">相談のあとにお渡しするもの</h3>
+      <ul>
+        <li>事業場ごとに「いつまでに、何をするか」をまとめた予定表（1枚）</li>
+      </ul>
     </div>
-    <p class="form-note">フォームには、分かる範囲で社員数と時期をお書きください。担当の医師から順にご連絡します。</p>
-    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeF6QFRc60WYbavuzhzeRi-msKDbGkxGaXLs9l8NWaJLPV_Jw/viewform" class="btn btn-ivory ext" target="_blank" rel="noopener">無料相談を申し込む</a>
+    <p style="margin-top:18px">フォームには、分かる範囲で社員数と時期をお書きください。担当の医師から順にご連絡します。</p>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeF6QFRc60WYbavuzhzeRi-msKDbGkxGaXLs9l8NWaJLPV_Jw/viewform" class="btn btn-mint" target="_blank" rel="noopener">無料相談を申し込む</a>
     <p class="small">Googleフォームが別タブで開きます。社労士の先生からの資料請求も、こちらからどうぞ。</p>
   </div>
 </section>
 </main>
 
-<footer class="site-foot">
+<div class="cta-bar" aria-label="お問い合わせ"><a href="#contact" class="main">30分の無料相談</a></div>
+<footer>
   <div class="container row">
-    <a href="../index.html" class="brand" aria-label="株式会社メドナビ トップへ"><img src="../images/logo-mark.svg" alt=""><span class="logo-txt"><span class="logo-en">Med<b>N</b>avi</span><span class="logo-ja">株式会社メドナビ</span></span></a>
+    <a href="../" class="brand" aria-label="株式会社メドナビ トップへ"><img src="../images/logo-mark.svg" alt=""><span class="logo-txt"><span class="logo-en">Med<b>N</b>avi</span><span class="logo-ja">株式会社メドナビ</span></span></a>
     <span>株式会社メドナビ（設立準備中）　&copy; 2026 MedNavi</span>
   </div>
 </footer>
-
-<script src="../assets/site.js"></script>
+<script>
+(()=>{const b=document.querySelector('.menu-btn'),n=document.getElementById('gnav');
+ if(b&&n){b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');b.setAttribute('aria-expanded',false)}))}
+ const bar=document.querySelector('.cta-bar'),hero=document.querySelector('.hero'),ct=document.getElementById('contact');
+ if(bar){let pastHero=false,atContact=false;const upd=()=>bar.classList.toggle('show',pastHero&&!atContact);
+  if(hero)new IntersectionObserver(e=>{pastHero=!e[0].isIntersecting;upd()}).observe(hero);
+  if(ct)new IntersectionObserver(e=>{atContact=e[0].isIntersecting;upd()}).observe(ct);}
+})();
+</script>
 </body>
 </html>

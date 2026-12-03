@@ -1,0 +1,37 @@
+# noteの最新記事3件を、毎朝トップページに反映する（2026-12-03、磯部さん了承「自動更新つきで公開」）
+# 記事が変わったときだけ index.html を書き換えてコミットする。手動でも実行できる（Actions タブ →「Run workflow」）。
+name: update-note
+
+on:
+  schedule:
+    - cron: "0 21 * * *"   # 毎日 6:00（日本時間）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-note
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: noteの最新記事を書き込む
+        run: python3 tools/update_note.py
+      - name: 変わっていればコミットして公開
+        run: |
+          if git diff --quiet -- index.html; then
+            echo "記事に変化なし"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "noteの最新記事を反映（自動）"
+          git push

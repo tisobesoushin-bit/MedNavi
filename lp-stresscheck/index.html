@@ -403,6 +403,18 @@ body{padding-bottom:72px}
 .hv-strength .os-flow li{background:var(--mint-strong);color:#fff}
 .hv-text{max-width:600px}
 .hero-v6 h1.hv-title em{display:inline-block}
+/* 2026-12-03 ストレスチェック契約企業様の入口（ログイン画面へ） */
+header .nav a.client{display:inline-flex;align-items:center;white-space:nowrap;color:#1f3a5f;background:#fff;border:2px solid #1f3a5f;padding:8px 18px;border-radius:999px;font-weight:700;font-size:.9rem;text-decoration:none;flex-shrink:0}
+header .nav a.client:hover{background:#e8eef5;color:#1f3a5f}
+header .gnav-cta a.client{border:2px solid #1f3a5f;color:#1f3a5f;background:#fff}
+.client-band{background:#f1f4f8;padding:44px 0}
+.client-band .box{background:#fff;border:1px solid #dfe4ea;border-radius:24px;padding:28px 32px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.client-band .txt{flex:1;min-width:260px}
+.client-band .ttl{font-size:1.2rem;font-weight:700;color:#1f3a5f;margin:0 0 6px}
+.client-band .txt p{margin:0;font-size:.95rem;color:#4f4f4f}
+.client-band a.btn{background:#1f3a5f;color:#fff;font-size:1.02rem;padding:16px 30px}
+.client-band a.btn:hover{background:#152a46;color:#fff}
+@media (max-width:900px){header .nav a.client{display:none}.client-band a.btn{width:100%}}
 </style>
 <link rel="stylesheet" href="../assets/lp-light.css">
 <script type="application/ld+json">
@@ -502,8 +514,10 @@ body{padding-bottom:72px}
       <div class="gnav-cta">
         <a href="#contact" class="main">無料相談を申し込む</a>
         <a href="./" class="sub">ストレスチェック</a>
+        <a href="../stresscheck/" class="client">ストレスチェック契約企業様はこちら</a>
       </div>
     </nav>
+    <a href="../stresscheck/" class="client">契約企業様ログイン</a>
     <a href="#contact" class="cta">無料で相談</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開閉"><span></span></button>
   </div>
@@ -818,6 +832,19 @@ body{padding-bottom:72px}
     <p style="margin-top:18px">フォームには、分かる範囲で社員数と時期をお書きください。担当の医師から順にご連絡します。</p>
     <a href="https://docs.google.com/forms/d/e/1FAIpQLSeF6QFRc60WYbavuzhzeRi-msKDbGkxGaXLs9l8NWaJLPV_Jw/viewform" class="btn btn-mint" target="_blank" rel="noopener">無料相談を申し込む</a>
     <p class="small">Googleフォームが別タブで開きます。社労士の先生からの資料請求も、こちらからどうぞ。</p>
+  </div>
+</section>
+
+<!-- 契約企業様の入口（2026-12-03） -->
+<section class="client-band" id="client" aria-label="ストレスチェック契約企業様">
+  <div class="container">
+    <div class="box">
+      <div class="txt">
+        <p class="ttl">ストレスチェック契約企業様はこちら</p>
+        <p>ご担当者様は、お渡ししたメールアドレスとパスワードでログインしてください。受検する社員の方は、メールで届いたリンクから回答できます（ログインは不要です）。</p>
+      </div>
+      <a href="../stresscheck/" class="btn">ご担当者ログイン →</a>
+    </div>
   </div>
 </section>
 </main>

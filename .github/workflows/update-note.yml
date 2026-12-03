@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: update-note
@@ -35,3 +36,7 @@ jobs:
           git add index.html
           git commit -m "noteの最新記事を反映（自動）"
           git push
+          # 自動のコミットでも公開ページが確実に作り直されるよう、Pages の作り直しを頼む
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages の作り直しの依頼に失敗（push で反映される場合は問題なし）"
+        env:
+          GH_TOKEN: ${{ github.token }}
